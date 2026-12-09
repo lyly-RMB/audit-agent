@@ -158,7 +158,7 @@ def build():
     s.append(ctable(["项目", "填写"], [
         ["运行环境", "Windows / Linux，Python 3.13（.venv 锁定），离线零联网；依赖按 requirements.lock 安装"],
         ["运行命令", "仓库根：.\\.venv\\Scripts\\python.exe app.py {build|infer|annotate|iterate|evaluate}；产品 web\\server.py --port 8765；回归 scripts\\m3_regression.py --rebuild（无随机种子，确定性）"],
-        ["成果位置", "源码仓库根；deliverables/（MANIFEST.json 逐文件 sha256）；iteration/（gate_report）。仓库链接【队伍核填，须可访问至 12-25】"],
+        ["成果位置", "源码仓库根；deliverables/（MANIFEST.json 逐文件 sha256）；iteration/（gate_report）。仓库链接 https://github.com/lyly-RMB/audit-agent"],
         ["需要说明的限制", "隐藏规则无公开样例、未验证；感知依赖本地 RapidOCR；无联网步骤"],
     ], [3.0 * cm, W - 3.0 * cm]))
 
