@@ -1,7 +1,0 @@
-{
-  "rule_id": "R050",
-  "version": "3.0",
-  "rule_text": "证明文件组件表中的 component_id 与型号配对须和申报清单逐项一致。型号集合相同但对应到不同组件 ID 仍不符合。",
-  "source_type": "official_rules_pack",
-  "title": ""
-}

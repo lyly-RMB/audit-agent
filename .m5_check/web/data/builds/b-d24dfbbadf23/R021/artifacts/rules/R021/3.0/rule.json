@@ -1,7 +1,0 @@
-{
-  "rule_id": "R021",
-  "version": "3.0",
-  "rule_text": "“型号”和“材料编号”须位于同一张具有可辨认边界的标签中。分散在两张标签上，即使同框也不满足要求。",
-  "source_type": "official_rules_pack",
-  "title": ""
-}

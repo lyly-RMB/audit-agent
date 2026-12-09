@@ -20,3 +20,10 @@ web/data/
 .idea/
 Thumbs.db
 .DS_Store
+
+# 录屏与探针产生的一次性产物（不入库）
+.m*_check/
+scripts/probe_*.py
+demo/cli_raw.mp4
+demo/web_cast.mp4
+demo/ai_segB.mp4

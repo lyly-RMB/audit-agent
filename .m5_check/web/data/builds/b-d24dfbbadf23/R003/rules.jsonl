@@ -1,1 +1,0 @@
-{"rule_id": "R003", "version": "3.0", "rule_text": "任务给出证明文件总页数 N 时，须提交第 1 至 N 页且每页页码可核对。明确缺页或页码超范围判为 reject；页码不可读判为 ambiguous。", "source_type": "official_rules_pack", "title": ""}

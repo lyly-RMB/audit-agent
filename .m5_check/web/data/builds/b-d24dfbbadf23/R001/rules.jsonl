@@ -1,1 +1,0 @@
-{"rule_id": "R001", "version": "3.0", "rule_text": "所有有外包装的商品，须提交一张可见包装主面四个边界的实拍图。未提交主视图，或明确裁去任一边界，判为 reject；遮挡导致不能确认边界时判为 ambiguous。", "source_type": "official_rules_pack", "title": ""}

@@ -1,1 +1,0 @@
-{"rule_id": "R002", "version": "3.0", "rule_text": "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。", "source_type": "official_rules_pack", "title": ""}
