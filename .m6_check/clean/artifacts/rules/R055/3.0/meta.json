@@ -1,0 +1,14 @@
+{
+  "rule_id": "R055",
+  "rule_version": "3.0",
+  "artifact_version": "r055-3.0-v1",
+  "title": "充电品类条件触发",
+  "rule_text_sha256": "c3d8a48b2137ba236ef9d059f0fbb2a52f831e4de50cf873adc57b5016895445",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [],
+  "spec_digest": "7c04f750f6f93f754a837ba864e8db239200896a4e61a98a1df4fee7c65eccb5"
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_schema": "artifact-manifest-1.0",
+  "protocol_version": "1.3.1",
+  "generator_spec": "v1",
+  "engine": {
+    "path": "engine",
+    "sha256": "b16836c4f1069184d4380fb5b77b3ae2f8ee1c5ae7847fd76f00b381e4d4c9f3"
+  },
+  "entries": [
+    {
+      "rule_id": "R029",
+      "rule_version": "3.0",
+      "artifact_version": "r029-3.0-v1",
+      "path": "rules/R029/3.0",
+      "sha256": "6ffd611f19c7acce6c8b5b55ac61d4e9a36160e9345a062e24305a616733d6bc",
+      "compiled": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rule_id": "R050",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R050@3.0",
+    "sha256": "d1abe0f8a1dad48b69a97161d8e7f93fcac1649ab4dda0e075e21b872e888188",
+    "quotes": [
+      "证明文件组件表中的 component_id 与型号配对须和申报清单逐项一致。",
+      "型号集合相同但对应到不同组件 ID 仍不符合。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "doc_structure_v1"
+    },
+    {
+      "need": "matrix_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "component_table",
+      "type": "mapping_table_match",
+      "table": "ev.cert.component_table",
+      "declared": "meta.declared_components",
+      "unreadable_field": "ev.cert.component_table_unreadable",
+      "reason_code": "component_mapping_mismatch",
+      "unreadable_reason_code": "component_cell_unreadable",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:mapping_table_match"
+  ],
+  "clarifications": []
+}

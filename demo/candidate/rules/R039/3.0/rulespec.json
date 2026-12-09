@@ -1,0 +1,44 @@
+{
+  "rule_id": "R039",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R039@3.0",
+    "sha256": "391a92bb09acf7304b31d40f5c3ee3f33010bff9eb88f297514dce3dfafa0580",
+    "quotes": [
+      "包装声明的可调高度区间须包含 declared_height_cm，区间端点允许等于申报值。",
+      "只允许 cm 与 mm 按 10 倍换算。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "height",
+      "type": "range_contains",
+      "range_field": "ev.pkg.adjustable_height",
+      "value": "meta.declared_height_cm",
+      "units": {
+        "cm": 1,
+        "mm": 0.1
+      },
+      "target_unit": "cm",
+      "reason_code": "height_out_of_range",
+      "format_reason_code": "range_not_numeric",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:range_contains"
+  ],
+  "clarifications": []
+}

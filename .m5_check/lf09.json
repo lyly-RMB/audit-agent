@@ -1,0 +1,29 @@
+{
+  "plugin_id": "conclusion",
+  "plugin_version": "0.1.0",
+  "input_schema_version": "1.3.1",
+  "metrics": {
+    "all": null,
+    "correct": null,
+    "accuracy": null,
+    "machine_review_rate": null,
+    "machine_accuracy": null,
+    "correct_decisive_coverage": null,
+    "quality": null,
+    "error": null,
+    "missing": null,
+    "invalid": null,
+    "extraneous": null,
+    "label_only_accuracy": null,
+    "applicability_accuracy": null
+  },
+  "diagnostics": [
+    {
+      "code": "empty_reference_set",
+      "detail": "no frozen truth set supplied; core metrics are null"
+    }
+  ],
+  "errors": [],
+  "command": "evaluate",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.3.1",
+  "command": "iterate",
+  "action": "changed",
+  "base_artifact_sha256": "486ab564d999d9ef7703c4bdf07ce9c457b898cb76b08c736fbe4fa9498e2ad8",
+  "candidate_artifact_sha256": "e70c866378af37b936c75aab56e87bafed777a6f4e71d6e48778120f7185e1d2",
+  "feedback_id": "fb-m4-selfcheck",
+  "base_rules": 62,
+  "applied_patches": [
+    {
+      "rule_id": "B001",
+      "rule_version": "3.0",
+      "kind": "threshold",
+      "check_id": "carrier",
+      "field": "threshold_mm",
+      "from": 90,
+      "to": 100.0
+    }
+  ],
+  "decisions": [
+    {
+      "packet_id": "p-bad",
+      "decision": "reject",
+      "reason": "建议以 80mm 为判据，但规则正文未出现该数值；不得借外部常量补齐规则口径",
+      "rule_citations": [
+        "在练习市场 Q，申报类别为“桌面灯”且供电方式为“可充电”的单件商品，应按以下要求提交包装实拍图和一份关联证明文件。商品申报信息明确给出市场、类别、供电方式、申报型号、包装最长边毫米数及审核基准日期。适用性无法确定时，判为 ambiguous 并列出缺失条件，不得依据图片猜测。\n\n1. 包装上应清晰展示一个“型号”字段和一个“材料编号”字段。型号经总则规定的型号归一化后，应与商品申报型号一致。材料"
+      ],
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "diagnosis": {
+        "rule_id": "B001",
+        "rule_version": "3.0",
+        "spec_encodes": {
+          "applicability": [
+            {
+              "field": "metadata.market",
+              "op": "eq",
+              "value": "Q"
+            },
+            {
+              "field": "metadata.category",
+              "op": "eq",
+              "value": "桌面灯"
+            },
+            {
+              "field": "metadata.power_mode",
+              "op": "eq",
+              "value": "可充电"
+            }
+          ],
+          "checks": [
+            {
+              "id": "label_fields",
+              "type": "field_present"
+            },
+            {
+              "id": "model_match",
+              "type": "normalized_equal"
+            },
+            {
+              "id": "matno_format",
+              "type": "regex_match"
+            },
+            {
+              "id": "same_label",
+              "type": "same_label_fields"
+            },
+            {
+              "id": "carrier",
+              "type": "carrier_by_edge"
+            },
+            {
+              "id": "cert_fields",
+              "type": "field_present"
+            },
+            {
+              "id": "cert_material_no_match",
+              "type": "cross_source_match"
+            },
+            {
+              "id": "cert_model_coverage",
+              "type": "set_coverage"
+            },
+            {
+              "id": "cert_date_valid",
+              "type": "date_valid"
+            },
+            {
+              "id": "cert_date_order",
+              "type": "date_order"
+            },
+            {
+              "id": "cert_period",
+              "type": "date_interval_contains"
+            },
+            {
+              "id": "void_gate",
+              "type": "void_status_gate"
+            },
+            {
+              "id": "dup_label_conflict",
+              "type": "conflict_priority"
+            },
+            {
+              "id": "same_no_cert_period_conflict",
+              "type": "conflict_priority"
+            }
+          ]
+        },
+        "observed": null,
+        "gap": "建议以 80mm 为判据，但规则正文未出现该数值；不得借外部常量补齐规则口径",
+        "hypothesis": "拒绝：判据无正文支持或改动后 spec 不合法，引用原文"
+      }
+    },
+    {
+      "packet_id": "p-good",
+      "decision": "accept",
+      "reason": "carrier.threshold_mm 90 -> 100.0（threshold 补丁，规则正文支持）",
+      "rule_citations": [
+        "包装最长边不小于 100 毫米时，标签应印制或粘贴在外包装上"
+      ],
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "patch": {
+        "kind": "threshold",
+        "check_id": "carrier",
+        "field": "threshold_mm",
+        "from": 90,
+        "to": 100.0
+      },
+      "diagnosis": {
+        "rule_id": "B001",
+        "rule_version": "3.0",
+        "spec_encodes": {
+          "applicability": [
+            {
+              "field": "metadata.market",
+              "op": "eq",
+              "value": "Q"
+            },
+            {
+              "field": "metadata.category",
+              "op": "eq",
+              "value": "桌面灯"
+            },
+            {
+              "field": "metadata.power_mode",
+              "op": "eq",
+              "value": "可充电"
+            }
+          ],
+          "checks": [
+            {
+              "id": "label_fields",
+              "type": "field_present"
+            },
+            {
+              "id": "model_match",
+              "type": "normalized_equal"
+            },
+            {
+              "id": "matno_format",
+              "type": "regex_match"
+            },
+            {
+              "id": "same_label",
+              "type": "same_label_fields"
+            },
+            {
+              "id": "carrier",
+              "type": "carrier_by_edge"
+            },
+            {
+              "id": "cert_fields",
+              "type": "field_present"
+            },
+            {
+              "id": "cert_material_no_match",
+              "type": "cross_source_match"
+            },
+            {
+              "id": "cert_model_coverage",
+              "type": "set_coverage"
+            },
+            {
+              "id": "cert_date_valid",
+              "type": "date_valid"
+            },
+            {
+              "id": "cert_date_order",
+              "type": "date_order"
+            },
+            {
+              "id": "cert_period",
+              "type": "date_interval_contains"
+            },
+            {
+              "id": "void_gate",
+              "type": "void_status_gate"
+            },
+            {
+              "id": "dup_label_conflict",
+              "type": "conflict_priority"
+            },
+            {
+              "id": "same_no_cert_period_conflict",
+              "type": "conflict_priority"
+            }
+          ]
+        },
+        "observed": null,
+        "gap": "spec 与正文一致的可落地参数差异：carrier.threshold_mm 90 -> 100.0",
+        "hypothesis": "应用 threshold 补丁（正文支持，过 linter）"
+      }
+    },
+    {
+      "packet_id": "p-label",
+      "decision": "defer",
+      "reason": "建议只改结论（pass），没有给出可校验的规则依据；单条教师结论不足以改写 RuleSpec",
+      "rule_citations": [
+        "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。"
+      ],
+      "audit_unit_id": "uec9d90d134e7bd39a0d3416c9d0628f1",
+      "diagnosis": {
+        "rule_id": "R060",
+        "rule_version": "3.0",
+        "spec_encodes": {
+          "applicability": [
+            {
+              "field": "metadata.scenario.is_practice_box",
+              "op": "is_true",
+              "value": null
+            }
+          ],
+          "checks": [
+            {
+              "id": "gap",
+              "type": "clarification_gap"
+            }
+          ]
+        },
+        "observed": null,
+        "gap": "建议只改结论（pass），没有给出可校验的规则依据；单条教师结论不足以改写 RuleSpec",
+        "hypothesis": "defer：建议无法落到当前产物的可校验参数位"
+      }
+    },
+    {
+      "packet_id": "p-unknown",
+      "decision": "defer",
+      "reason": "repair 输入中没有该 audit_unit_id，无法把建议落到任何产物上",
+      "rule_citations": [],
+      "audit_unit_id": "u-not-in-repair-set",
+      "diagnosis": {
+        "rule_id": null,
+        "rule_version": null,
+        "spec_encodes": {
+          "applicability": [],
+          "checks": []
+        },
+        "observed": null,
+        "gap": "repair 输入中没有该 audit_unit_id，无法把建议落到任何产物上",
+        "hypothesis": "defer：建议无法落到当前产物的可校验参数位"
+      }
+    }
+  ],
+  "agent": {
+    "mode": "diagnosis-driven",
+    "catalog": [
+      "threshold",
+      "op",
+      "applicability"
+    ],
+    "predictions_provided": false,
+    "patches_by_kind": {
+      "threshold": 1
+    },
+    "diagnosed": 4
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "venv": "C:\\Users\\Administrator\\Desktop\\o2-audit-agent\\.m6_check\\clean\\venv",
+  "python": "C:\\Users\\Administrator\\Desktop\\o2-audit-agent\\.m6_check\\clean\\venv\\Scripts\\python.exe",
+  "elapsed_seconds": 242.5,
+  "artifacts_digest": "e2d6d8e3d5462e6bc3a9cce38c13a75cfb2288ce9e900e12a2ccae1b44e54ac0",
+  "canonical_digest": "e2d6d8e3d5462e6bc3a9cce38c13a75cfb2288ce9e900e12a2ccae1b44e54ac0",
+  "cases": 8,
+  "total": 8
+}

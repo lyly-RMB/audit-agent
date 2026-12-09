@@ -1,0 +1,54 @@
+{
+  "rule_id": "R058",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R058@3.0",
+    "sha256": "1410ff8170a55f31d0b15e6d375ac3b5446c56387063381aa6c8a9c8d62fc2db",
+    "quotes": [
+      "生产日期早于 2026-01-01 时型号前缀要求 OLD-，当天及之后要求 NEW-。",
+      "前缀大小写精确比较，不按审核日期选版本。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "new_prefix",
+      "type": "regex_match",
+      "target": "ev.label.model",
+      "pattern": "^NEW-",
+      "gate": {
+        "field": "ev.pkg.production_date",
+        "op": "date_ge",
+        "value": "2026-01-01"
+      },
+      "reason_code": "version_prefix_mismatch"
+    },
+    {
+      "id": "old_prefix",
+      "type": "regex_match",
+      "target": "ev.label.model",
+      "pattern": "^OLD-",
+      "gate": {
+        "field": "ev.pkg.production_date",
+        "op": "date_lt",
+        "value": "2026-01-01"
+      },
+      "reason_code": "version_prefix_mismatch"
+    }
+  ],
+  "capabilities": [
+    "check:regex_match"
+  ],
+  "clarifications": []
+}

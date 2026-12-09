@@ -1,0 +1,71 @@
+{
+  "rule_id": "R020",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R020@3.0",
+    "sha256": "076189781e9b198af2443ab95731bfccb1a22079d582ae06b0d234d8525334a3",
+    "quotes": [
+      "序列号应直接标记或固定在商品本体上。",
+      "仅出现在外包装或可自由取下的说明纸上不满足要求。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "connection_v1"
+    },
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "on_package",
+      "type": "conditional_trigger",
+      "field": "ev.carrier.kind",
+      "op": "eq",
+      "value": "on_outer_package",
+      "then": "violate",
+      "gate": {
+        "field": "ev.pkg.serial",
+        "op": "exists"
+      },
+      "reason_code": "serial_on_package_only",
+      "unknown_code": "carrier_unknown",
+      "cite": [
+        "ev.carrier.kind",
+        "ev.pkg.serial"
+      ],
+      "decisive": true
+    },
+    {
+      "id": "on_free_tag",
+      "type": "conditional_trigger",
+      "field": "ev.carrier.kind",
+      "op": "eq",
+      "value": "hangtag",
+      "then": "violate",
+      "gate": {
+        "field": "ev.pkg.serial",
+        "op": "exists"
+      },
+      "reason_code": "serial_on_detachable_tag",
+      "unknown_code": "carrier_unknown",
+      "cite": [
+        "ev.carrier.kind",
+        "ev.pkg.serial"
+      ],
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:conditional_trigger"
+  ],
+  "clarifications": []
+}

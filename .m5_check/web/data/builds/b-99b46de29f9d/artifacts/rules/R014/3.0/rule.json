@@ -1,0 +1,7 @@
+{
+  "rule_id": "R014",
+  "version": "3.0",
+  "rule_text": "包装“批次号”须为真实公历日期 YYYYMMDD、一个半角连字符、3 位数字流水号。非法日期或字段结构错误判为 reject。",
+  "source_type": "official_rules_pack",
+  "title": ""
+}

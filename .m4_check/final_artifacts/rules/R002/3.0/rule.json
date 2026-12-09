@@ -1,0 +1,18 @@
+{
+  "rule_id": "R002",
+  "version": "3.0",
+  "title": "声明检查面覆盖",
+  "rule_family_id": "F01",
+  "rule_family": "实拍证据完整性",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "certificate_pages",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

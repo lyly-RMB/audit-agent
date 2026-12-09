@@ -1,0 +1,38 @@
+{
+  "rule_id": "R002",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R002@3.0",
+    "sha256": "d8982265ca5594eebbad71ba9af3e598e4585d75a9c8d0b75c3377aec9811661",
+    "quotes": [
+      "任务申报 required_faces 中列出的每个包装检查面都须提交实拍图。",
+      "明确少一面即判为 reject；同一张图可覆盖多个可辨认的检查面。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "face_view_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "required_faces",
+      "type": "face_coverage",
+      "mode": "faces",
+      "reason_code": "required_face_missing",
+      "unknown_code": "required_faces_unspecified",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:face_coverage"
+  ],
+  "clarifications": []
+}

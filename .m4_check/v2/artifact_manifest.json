@@ -1,0 +1,507 @@
+{
+  "manifest_schema": "artifact-manifest-1.0",
+  "protocol_version": "1.3.1",
+  "generator_spec": "v1",
+  "engine": {
+    "path": "engine",
+    "sha256": "b16836c4f1069184d4380fb5b77b3ae2f8ee1c5ae7847fd76f00b381e4d4c9f3"
+  },
+  "entries": [
+    {
+      "rule_id": "B001",
+      "rule_version": "3.0",
+      "artifact_version": "b001-3.0-v1",
+      "path": "rules/B001/3.0",
+      "sha256": "384b6f86ad5e0a818f7db84a74ecbdc9fa358fd6addf664b3fbda845b163a5aa",
+      "compiled": true
+    },
+    {
+      "rule_id": "B001",
+      "rule_version": "3.1",
+      "artifact_version": "b001-3.1-v1",
+      "path": "rules/B001/3.1",
+      "sha256": "a6b1b9600429bccde5096d909a0b23e04a468de0f2cea8d1aa3b1dca71d14874",
+      "compiled": true
+    },
+    {
+      "rule_id": "R001",
+      "rule_version": "3.0",
+      "artifact_version": "r001-3.0-v1",
+      "path": "rules/R001/3.0",
+      "sha256": "b1eebf6e8aa5c4eb8e771676b7debc088699c4d88066ea35ec96b9ff7bf856d2",
+      "compiled": true
+    },
+    {
+      "rule_id": "R002",
+      "rule_version": "3.0",
+      "artifact_version": "r002-3.0-v1",
+      "path": "rules/R002/3.0",
+      "sha256": "f36eb0c926ffac96f164f6e7542eebd48d3d81d9d3b19fe5334b82a8c82f4c87",
+      "compiled": true
+    },
+    {
+      "rule_id": "R003",
+      "rule_version": "3.0",
+      "artifact_version": "r003-3.0-v1",
+      "path": "rules/R003/3.0",
+      "sha256": "8932d6994eeeb60554d33fb70ab01f23ba251e5d76f31059b74dfa6a381c9082",
+      "compiled": true
+    },
+    {
+      "rule_id": "R004",
+      "rule_version": "3.0",
+      "artifact_version": "r004-3.0-v1",
+      "path": "rules/R004/3.0",
+      "sha256": "baed9274f7a4f065a80ee43be350292b7cb41cb45dfd8b59dfbac22308c1d59c",
+      "compiled": true
+    },
+    {
+      "rule_id": "R005",
+      "rule_version": "3.0",
+      "artifact_version": "r005-3.0-v1",
+      "path": "rules/R005/3.0",
+      "sha256": "2ec817f89d9fe5ec474fd91a57dfd137464e0582703f9db60ba9dc5ba7c0ac4f",
+      "compiled": true
+    },
+    {
+      "rule_id": "R006",
+      "rule_version": "3.0",
+      "artifact_version": "r006-3.0-v1",
+      "path": "rules/R006/3.0",
+      "sha256": "8ea055aabc5103125779009dbb5b18cccd52c9ff9f7ef4152c6c0363b4f52ad1",
+      "compiled": true
+    },
+    {
+      "rule_id": "R007",
+      "rule_version": "3.0",
+      "artifact_version": "r007-3.0-v1",
+      "path": "rules/R007/3.0",
+      "sha256": "911ec9a3e63ebac329e79dc3f78154044c82566ba69e0281df8a1234f10c81dd",
+      "compiled": true
+    },
+    {
+      "rule_id": "R008",
+      "rule_version": "3.0",
+      "artifact_version": "r008-3.0-v1",
+      "path": "rules/R008/3.0",
+      "sha256": "832ea6b685cba236b14cb09a91764ebfc201168be894da988cd6a7a8ff9c1d4d",
+      "compiled": true
+    },
+    {
+      "rule_id": "R009",
+      "rule_version": "3.0",
+      "artifact_version": "r009-3.0-v1",
+      "path": "rules/R009/3.0",
+      "sha256": "880badbb9d4a02f6382b44c327245ff6e9a688b4e40a82546a029c85dd20dc03",
+      "compiled": true
+    },
+    {
+      "rule_id": "R010",
+      "rule_version": "3.0",
+      "artifact_version": "r010-3.0-v1",
+      "path": "rules/R010/3.0",
+      "sha256": "4878cdf2f6e1edf5cfabc3ea6608a5c128bbd3b40b50059906ed09bee6dbeae4",
+      "compiled": true
+    },
+    {
+      "rule_id": "R011",
+      "rule_version": "3.0",
+      "artifact_version": "r011-3.0-v1",
+      "path": "rules/R011/3.0",
+      "sha256": "cfe731d5550da784c312f34f3d8e26f39fcf53fc917ace6f2be90171732ba335",
+      "compiled": true
+    },
+    {
+      "rule_id": "R012",
+      "rule_version": "3.0",
+      "artifact_version": "r012-3.0-v1",
+      "path": "rules/R012/3.0",
+      "sha256": "2348b91fee2b1a4bae028546c7ef2ad771d7b6a0ce237a2e084202e3ca5309df",
+      "compiled": true
+    },
+    {
+      "rule_id": "R013",
+      "rule_version": "3.0",
+      "artifact_version": "r013-3.0-v1",
+      "path": "rules/R013/3.0",
+      "sha256": "f639749c5f89b62d7da09b35640b39a3e1e4d1f5f47b9959aec204d1e5336494",
+      "compiled": true
+    },
+    {
+      "rule_id": "R014",
+      "rule_version": "3.0",
+      "artifact_version": "r014-3.0-v1",
+      "path": "rules/R014/3.0",
+      "sha256": "f436098fdd15aa6cb666f2f833c36240583104fb841a975ea9ab13145e33993f",
+      "compiled": true
+    },
+    {
+      "rule_id": "R015",
+      "rule_version": "3.0",
+      "artifact_version": "r015-3.0-v1",
+      "path": "rules/R015/3.0",
+      "sha256": "261e4e7b2fd2beb74a4d7cd35d9d348b99df85a4c25aae877800e4d9ea9f347a",
+      "compiled": true
+    },
+    {
+      "rule_id": "R016",
+      "rule_version": "3.0",
+      "artifact_version": "r016-3.0-v1",
+      "path": "rules/R016/3.0",
+      "sha256": "5f91e1e4565f31ba781a4bdd8bea8b254ebe87ad0f44c3a4bb4f94e8589f463c",
+      "compiled": true
+    },
+    {
+      "rule_id": "R017",
+      "rule_version": "3.0",
+      "artifact_version": "r017-3.0-v1",
+      "path": "rules/R017/3.0",
+      "sha256": "6c166c0d8249032047ed0cebdc8a5b2782b86f2201be2358f380da271b4818dc",
+      "compiled": true
+    },
+    {
+      "rule_id": "R018",
+      "rule_version": "3.0",
+      "artifact_version": "r018-3.0-v1",
+      "path": "rules/R018/3.0",
+      "sha256": "f58356edec39861dc6c04a62905dcb432d98e32917d0a37de69255f09e9fb19f",
+      "compiled": true
+    },
+    {
+      "rule_id": "R019",
+      "rule_version": "3.0",
+      "artifact_version": "r019-3.0-v1",
+      "path": "rules/R019/3.0",
+      "sha256": "049d294b9c70238bbf2179188358fdcefc72e5cd91cecdbe571aae4800961442",
+      "compiled": true
+    },
+    {
+      "rule_id": "R020",
+      "rule_version": "3.0",
+      "artifact_version": "r020-3.0-v1",
+      "path": "rules/R020/3.0",
+      "sha256": "39801bc9084e954d278bbff2997e7b0bfccc2e0515d12ae6b0979d3d295dc8ec",
+      "compiled": true
+    },
+    {
+      "rule_id": "R021",
+      "rule_version": "3.0",
+      "artifact_version": "r021-3.0-v1",
+      "path": "rules/R021/3.0",
+      "sha256": "d97e73c3169373ffcc379a51b212215824b4430e286060233e6c3e3469d505aa",
+      "compiled": true
+    },
+    {
+      "rule_id": "R022",
+      "rule_version": "3.0",
+      "artifact_version": "r022-3.0-v1",
+      "path": "rules/R022/3.0",
+      "sha256": "0cdc8709f690d618c1ff39a9df3652d14baaf7e0f6dd025d0fec1d95d9643359",
+      "compiled": true
+    },
+    {
+      "rule_id": "R023",
+      "rule_version": "3.0",
+      "artifact_version": "r023-3.0-v1",
+      "path": "rules/R023/3.0",
+      "sha256": "9821720d283daa56b8b604eaabf9b96c4256eecd048f96a6dee652ddd01e467e",
+      "compiled": true
+    },
+    {
+      "rule_id": "R024",
+      "rule_version": "3.0",
+      "artifact_version": "r024-3.0-v1",
+      "path": "rules/R024/3.0",
+      "sha256": "7dde43e764d84cd91ed92d21b014f90298b524525b9e83de918b6a19f932ae91",
+      "compiled": true
+    },
+    {
+      "rule_id": "R025",
+      "rule_version": "3.0",
+      "artifact_version": "r025-3.0-v1",
+      "path": "rules/R025/3.0",
+      "sha256": "af0fd0243254ee19b0f9fa1d54bb4fb6ca7c59b9e6208a04ec5d5ac7c48775b6",
+      "compiled": true
+    },
+    {
+      "rule_id": "R026",
+      "rule_version": "3.0",
+      "artifact_version": "r026-3.0-v1",
+      "path": "rules/R026/3.0",
+      "sha256": "acbf4e12c6713cd77467cd7eea28ea1761aa031b5b38d9c81ff9e92d113d8130",
+      "compiled": true
+    },
+    {
+      "rule_id": "R027",
+      "rule_version": "3.0",
+      "artifact_version": "r027-3.0-v1",
+      "path": "rules/R027/3.0",
+      "sha256": "9a9cf5045e8fee499d14a43fa0ed6a75230271f1821096f4da5168cc3a102e42",
+      "compiled": true
+    },
+    {
+      "rule_id": "R028",
+      "rule_version": "3.0",
+      "artifact_version": "r028-3.0-v1",
+      "path": "rules/R028/3.0",
+      "sha256": "faaaaea54289d0b3ad8feeac8d4120fefca19abadc5f89655cee22bce9a12bbd",
+      "compiled": true
+    },
+    {
+      "rule_id": "R029",
+      "rule_version": "3.0",
+      "artifact_version": "r029-3.0-v1",
+      "path": "rules/R029/3.0",
+      "sha256": "6ffd611f19c7acce6c8b5b55ac61d4e9a36160e9345a062e24305a616733d6bc",
+      "compiled": true
+    },
+    {
+      "rule_id": "R030",
+      "rule_version": "3.0",
+      "artifact_version": "r030-3.0-v1",
+      "path": "rules/R030/3.0",
+      "sha256": "b636876ab7d1cf602e16391bfd23a36c30bdeb590da456f0a1f667a7c841f256",
+      "compiled": true
+    },
+    {
+      "rule_id": "R031",
+      "rule_version": "3.0",
+      "artifact_version": "r031-3.0-v1",
+      "path": "rules/R031/3.0",
+      "sha256": "e657512560c991dddb1d4d94677944aa1825b73fb519c6cb77f6055735d12e07",
+      "compiled": true
+    },
+    {
+      "rule_id": "R032",
+      "rule_version": "3.0",
+      "artifact_version": "r032-3.0-v1",
+      "path": "rules/R032/3.0",
+      "sha256": "fd29c439b00f8c90c88021c05ca820d94abc65004d8ac74ef45303e00bd766bf",
+      "compiled": true
+    },
+    {
+      "rule_id": "R033",
+      "rule_version": "3.0",
+      "artifact_version": "r033-3.0-v1",
+      "path": "rules/R033/3.0",
+      "sha256": "b23df3511fdb7dd81047dc0a9c95e6cea546f69cb1138c0112af9cce54de58dc",
+      "compiled": true
+    },
+    {
+      "rule_id": "R034",
+      "rule_version": "3.0",
+      "artifact_version": "r034-3.0-v1",
+      "path": "rules/R034/3.0",
+      "sha256": "0a8ac93bda1d5ade37ab38af3dfb05b7a3ca9738c52dfef15873211b45df8a15",
+      "compiled": true
+    },
+    {
+      "rule_id": "R035",
+      "rule_version": "3.0",
+      "artifact_version": "r035-3.0-v1",
+      "path": "rules/R035/3.0",
+      "sha256": "ee1e0dba079556aaec0ab54fc0fd96a59579ed4c046025034346c215c666b881",
+      "compiled": true
+    },
+    {
+      "rule_id": "R036",
+      "rule_version": "3.0",
+      "artifact_version": "r036-3.0-v1",
+      "path": "rules/R036/3.0",
+      "sha256": "449a61aa24e912612a162fcd15adeb96d98c9aa68becf0da49036d4ebe8559f2",
+      "compiled": true
+    },
+    {
+      "rule_id": "R037",
+      "rule_version": "3.0",
+      "artifact_version": "r037-3.0-v1",
+      "path": "rules/R037/3.0",
+      "sha256": "d9b85466e3a8425bbe18e17ecbe94fcdbfdb41f67fd8bf73b29f739a08d0595a",
+      "compiled": true
+    },
+    {
+      "rule_id": "R038",
+      "rule_version": "3.0",
+      "artifact_version": "r038-3.0-v1",
+      "path": "rules/R038/3.0",
+      "sha256": "ceeb057a28b61d2aacce9e4c85c6c0f066d955499fcd332be7cd9a826795085e",
+      "compiled": true
+    },
+    {
+      "rule_id": "R039",
+      "rule_version": "3.0",
+      "artifact_version": "r039-3.0-v1",
+      "path": "rules/R039/3.0",
+      "sha256": "aaca311ce0199b6ff6584404364455e803bfe92775122aa751ef1fde7d7dfd11",
+      "compiled": true
+    },
+    {
+      "rule_id": "R040",
+      "rule_version": "3.0",
+      "artifact_version": "r040-3.0-v1",
+      "path": "rules/R040/3.0",
+      "sha256": "780e94f657b3b8de60736ef2676aa91bf567decfb0fd96a4df22cc8d3d81f660",
+      "compiled": true
+    },
+    {
+      "rule_id": "R041",
+      "rule_version": "3.0",
+      "artifact_version": "r041-3.0-v1",
+      "path": "rules/R041/3.0",
+      "sha256": "d9954fb6ff88808fd4a8dbd0abb5204210cfe25088d3d1cdc8a15d6b2e67cfc7",
+      "compiled": true
+    },
+    {
+      "rule_id": "R042",
+      "rule_version": "3.0",
+      "artifact_version": "r042-3.0-v1",
+      "path": "rules/R042/3.0",
+      "sha256": "a1b9059a0eb94d2bd2ce7f74f35decb7140cd0f8d0c1f126a7b65774b75a4119",
+      "compiled": true
+    },
+    {
+      "rule_id": "R043",
+      "rule_version": "3.0",
+      "artifact_version": "r043-3.0-v1",
+      "path": "rules/R043/3.0",
+      "sha256": "319497c98207c080034065386fdd8bedc7a2181ea3414d5015fbf6961096365e",
+      "compiled": true
+    },
+    {
+      "rule_id": "R044",
+      "rule_version": "3.0",
+      "artifact_version": "r044-3.0-v1",
+      "path": "rules/R044/3.0",
+      "sha256": "3ba3c95b3d0eaf816f9b898580fb4856c4c33697734e09ff8f1cc7668e178d49",
+      "compiled": true
+    },
+    {
+      "rule_id": "R045",
+      "rule_version": "3.0",
+      "artifact_version": "r045-3.0-v1",
+      "path": "rules/R045/3.0",
+      "sha256": "127880bc87aad2835cacb71ee08cc3b08e584064acc6c0c804e94b740c9634f2",
+      "compiled": true
+    },
+    {
+      "rule_id": "R046",
+      "rule_version": "3.0",
+      "artifact_version": "r046-3.0-v1",
+      "path": "rules/R046/3.0",
+      "sha256": "b820649cdebb7e12968ea7ddc2b934a8fc0087a2e3a674046bea61916a40be72",
+      "compiled": true
+    },
+    {
+      "rule_id": "R047",
+      "rule_version": "3.0",
+      "artifact_version": "r047-3.0-v1",
+      "path": "rules/R047/3.0",
+      "sha256": "1d714e2a35c9848ef00e48058790de35adb77b017d7ed9572139b7906777ff7f",
+      "compiled": true
+    },
+    {
+      "rule_id": "R048",
+      "rule_version": "3.0",
+      "artifact_version": "r048-3.0-v1",
+      "path": "rules/R048/3.0",
+      "sha256": "c98ef5576a0f135ce90325ac9ad57c492071970f161c5ee63d818c8f80d21196",
+      "compiled": true
+    },
+    {
+      "rule_id": "R049",
+      "rule_version": "3.0",
+      "artifact_version": "r049-3.0-v1",
+      "path": "rules/R049/3.0",
+      "sha256": "dec5713b7b5a5bd618df5efd369c7da634fcb5a0c9059b73f8edca89c51dd534",
+      "compiled": true
+    },
+    {
+      "rule_id": "R050",
+      "rule_version": "3.0",
+      "artifact_version": "r050-3.0-v1",
+      "path": "rules/R050/3.0",
+      "sha256": "100b346b78d2197068a60c2e67e5c6e976e399a197148180ad4f62b3d1d9f6e3",
+      "compiled": true
+    },
+    {
+      "rule_id": "R051",
+      "rule_version": "3.0",
+      "artifact_version": "r051-3.0-v1",
+      "path": "rules/R051/3.0",
+      "sha256": "9f115045ecf51c0bca25f5dc46fd421ade3e8a15875e11adfc014224eb336521",
+      "compiled": true
+    },
+    {
+      "rule_id": "R052",
+      "rule_version": "3.0",
+      "artifact_version": "r052-3.0-v1",
+      "path": "rules/R052/3.0",
+      "sha256": "8f62ce9e8ddc26a387621606d31bb76a9da93c75e3164a6d2eeb34ce7030a407",
+      "compiled": true
+    },
+    {
+      "rule_id": "R053",
+      "rule_version": "3.0",
+      "artifact_version": "r053-3.0-v1",
+      "path": "rules/R053/3.0",
+      "sha256": "6f71a05c6211a507c9e64b32889224d5443fefd4d01157cf556ca35d70d4d087",
+      "compiled": true
+    },
+    {
+      "rule_id": "R054",
+      "rule_version": "3.0",
+      "artifact_version": "r054-3.0-v1",
+      "path": "rules/R054/3.0",
+      "sha256": "ebe419357f4582c6e57b197a827b47790dc357c18deaf2d185f15db405fc3dcb",
+      "compiled": true
+    },
+    {
+      "rule_id": "R055",
+      "rule_version": "3.0",
+      "artifact_version": "r055-3.0-v1",
+      "path": "rules/R055/3.0",
+      "sha256": "f5335d5362bfff0e8c1e56e701cca386bde4ca4c84d19991e5537c4a712c17c0",
+      "compiled": true
+    },
+    {
+      "rule_id": "R056",
+      "rule_version": "3.0",
+      "artifact_version": "r056-3.0-v1",
+      "path": "rules/R056/3.0",
+      "sha256": "4fbd9fc1e62ad58c4571c0845fdba9a227df9d35903ae61f7e57f66bd744ad08",
+      "compiled": true
+    },
+    {
+      "rule_id": "R057",
+      "rule_version": "3.0",
+      "artifact_version": "r057-3.0-v1",
+      "path": "rules/R057/3.0",
+      "sha256": "439b12dd59654f646f61a7a0139de9460c99f499279d01b9ec9e83b92c93aeed",
+      "compiled": true
+    },
+    {
+      "rule_id": "R058",
+      "rule_version": "3.0",
+      "artifact_version": "r058-3.0-v1",
+      "path": "rules/R058/3.0",
+      "sha256": "8bef99aa619014fb00c4f55437c92dbeaf0978ede3f75a7051d5dc90fb287163",
+      "compiled": true
+    },
+    {
+      "rule_id": "R059",
+      "rule_version": "3.0",
+      "artifact_version": "r059-3.0-v1",
+      "path": "rules/R059/3.0",
+      "sha256": "2c2a3f24f590be4cdc33528366f7d4d6e0dae4af00081a44ee610da629c4c881",
+      "compiled": true
+    },
+    {
+      "rule_id": "R060",
+      "rule_version": "3.0",
+      "artifact_version": "r060-3.0-v1",
+      "path": "rules/R060/3.0",
+      "sha256": "45eadbf8c715c9eba016580e51835468e8cb173add93f553cd13ffc2c26240ad",
+      "compiled": true
+    }
+  ]
+}

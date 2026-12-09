@@ -1,0 +1,20 @@
+{
+  "rule_id": "R049",
+  "rule_version": "3.0",
+  "artifact_version": "r049-3.0-v1",
+  "title": "材料编号跨源一致",
+  "rule_text_sha256": "04585d3cb681c8fb1487c5e83ee25fbf7ef92da6b76bc219143f49ad725d5317",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "12e117c82e861d30f1a2f231c3f5dd3195d78738c6c3107cf95b3e8a0d9fef75"
+}

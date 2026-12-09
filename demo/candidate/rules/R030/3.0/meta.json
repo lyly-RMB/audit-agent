@@ -1,0 +1,20 @@
+{
+  "rule_id": "R030",
+  "rule_version": "3.0",
+  "artifact_version": "r030-3.0-v1",
+  "title": "标志最小相对高度",
+  "rule_text_sha256": "da1eaad199e1f955a6565b3988f17ed622f46f346f08e566a3c3c5718ce924b7",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "a3311d3cc7e0ad39fa96641687cedeb6ecaf74e06d44c14eded8fab2dd5ea27e"
+}

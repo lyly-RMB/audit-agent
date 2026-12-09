@@ -1,0 +1,14 @@
+{
+  "rule_id": "R055",
+  "rule_version": "3.0",
+  "artifact_version": "r055-3.0-v1",
+  "title": "",
+  "rule_text_sha256": "c3d8a48b2137ba236ef9d059f0fbb2a52f831e4de50cf873adc57b5016895445",
+  "source_type": "official_rules_pack",
+  "general_policy_ref": null,
+  "general_policy_version": null,
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [],
+  "spec_digest": "7c04f750f6f93f754a837ba864e8db239200896a4e61a98a1df4fee7c65eccb5"
+}

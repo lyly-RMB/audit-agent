@@ -1,0 +1,78 @@
+{
+  "rule_id": "R048",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R048@3.0",
+    "sha256": "e256d8ad10659ca1770f0c678fe2233f5a50a1bfe3e04690dd33f1b9573169cf",
+    "quotes": [
+      "任务提供撤回日期的证明文件，在审核基准日期早于撤回日时可继续按有效期判断；在撤回日当天及之后判为 reject。",
+      "撤回日合法但早于签发日则判为 ambiguous。"
+    ]
+  },
+  "applicability": {
+    "all": [
+      {
+        "field": "metadata.withdrawal_date",
+        "op": "exists"
+      }
+    ],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "doc_structure_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "withdraw_before_issue",
+      "type": "conditional_trigger",
+      "field": "meta.withdrawal_date",
+      "op": "date_lt",
+      "value": "ev.cert.start",
+      "then": "unknown",
+      "reason_code": "withdrawal_before_issue",
+      "unknown_code": "date_unreadable",
+      "cite": [
+        "ev.cert.start",
+        "ev.cert.end"
+      ]
+    },
+    {
+      "id": "withdrawn",
+      "type": "conditional_trigger",
+      "field": "meta.withdrawal_date",
+      "op": "date_le",
+      "value": "task.review_date",
+      "then": "violate",
+      "gate": {
+        "field": "ev.cert.start",
+        "op": "date_le",
+        "value": "meta.withdrawal_date"
+      },
+      "reason_code": "file_withdrawn",
+      "unknown_code": "date_unreadable",
+      "cite": [
+        "ev.cert.start",
+        "ev.cert.end"
+      ]
+    },
+    {
+      "id": "period",
+      "type": "date_interval_contains",
+      "start": "ev.cert.start",
+      "end": "ev.cert.end",
+      "at": "task.review_date",
+      "reason_code": "certificate_period_not_covering"
+    }
+  ],
+  "capabilities": [
+    "check:conditional_trigger",
+    "check:date_interval_contains",
+    "date:gregorian_v1"
+  ],
+  "clarifications": []
+}

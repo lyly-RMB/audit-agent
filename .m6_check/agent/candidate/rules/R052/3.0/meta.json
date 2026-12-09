@@ -1,0 +1,20 @@
+{
+  "rule_id": "R052",
+  "rule_version": "3.0",
+  "artifact_version": "r052-3.0-v1",
+  "title": "包装规格与证明规格对应",
+  "rule_text_sha256": "28ec83c2ade3b9f12ffbfe6938691102de54d27d1a1dd1333cf2c5f6a509f97a",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "36b1d9d2b5c168f8dc3699f63de24a421825fd930ac284ecf5c7e4821d1f5ee3"
+}

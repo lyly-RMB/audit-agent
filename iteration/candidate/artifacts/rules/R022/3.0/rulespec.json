@@ -1,0 +1,42 @@
+{
+  "rule_id": "R022",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R022@3.0",
+    "sha256": "ecdff595b0643ece01f09f72de2fa467e63190204e132957f74756afe611dd17",
+    "quotes": [
+      "package_longest_edge_mm 小于 80 时，材料编号可位于固定附签；大于或等于 80 时须在外包装。",
+      "尺寸缺失判为 ambiguous，不从照片估计。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "connection_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "carrier",
+      "type": "carrier_by_edge",
+      "edge_field": "meta.package_longest_edge_mm",
+      "threshold_mm": 80,
+      "lt_branch": "hangtag_with_connection",
+      "ge_branch": "on_outer_package",
+      "ge_reason_code": "tag_used_above_threshold",
+      "lt_reason_code": "tag_not_connected",
+      "detached_reason_code": "tag_without_carrier",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:carrier_by_edge"
+  ],
+  "clarifications": []
+}

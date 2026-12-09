@@ -1,0 +1,20 @@
+{
+  "rule_id": "R012",
+  "rule_version": "3.0",
+  "artifact_version": "r012-3.0-v1",
+  "title": "",
+  "rule_text_sha256": "2defebffe3fbb1592ccdccdff06949e9eccd5b84de494d20292f8d2f31c2411d",
+  "source_type": "official_rules_pack",
+  "general_policy_ref": null,
+  "general_policy_version": null,
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "ae449440f802178b898275cad962fdf1a81f6f2a443f0c373e16e07dbc378518"
+}

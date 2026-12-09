@@ -1,0 +1,18 @@
+{
+  "rule_id": "R001",
+  "version": "3.0",
+  "title": "包装主视图完整性",
+  "rule_family_id": "F01",
+  "rule_family": "实拍证据完整性",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "所有有外包装的商品，须提交一张可见包装主面四个边界的实拍图。未提交主视图，或明确裁去任一边界，判为 reject；遮挡导致不能确认边界时判为 ambiguous。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "certificate_pages",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

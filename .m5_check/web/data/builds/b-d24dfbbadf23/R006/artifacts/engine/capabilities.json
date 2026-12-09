@@ -1,0 +1,63 @@
+{
+  "spec_version": "rulespec-1.0",
+  "checks": {
+    "field_present": "checks-0.2.0",
+    "regex_match": "checks-0.1.0",
+    "normalized_equal": "checks-0.1.0",
+    "set_coverage": "checks-0.1.0",
+    "date_valid": "checks-0.1.0",
+    "date_order": "checks-0.1.0",
+    "date_interval_contains": "checks-0.1.0",
+    "date_plus_days": "checks-0.2.0",
+    "cross_source_match": "checks-0.1.0",
+    "same_label_fields": "checks-0.1.0",
+    "carrier_by_edge": "checks-0.1.0",
+    "face_coverage": "checks-0.3.0",
+    "page_completeness": "checks-0.3.0",
+    "connection_evidence": "checks-0.2.0",
+    "occlusion_recheck": "checks-0.3.0",
+    "source_type_gate": "checks-0.2.0",
+    "position_check": "checks-0.3.0",
+    "cut_line_cross": "checks-0.3.0",
+    "shape_check": "checks-0.3.0",
+    "color_dot_match": "checks-0.3.0",
+    "ratio_check": "checks-0.3.0",
+    "exact_text_present": "checks-0.2.0",
+    "text_conflict": "checks-0.2.0",
+    "ordered_steps": "checks-0.2.0",
+    "paired_conditions": "checks-0.2.0",
+    "unit_convert_compare": "checks-0.2.0",
+    "percent_sum": "checks-0.2.0",
+    "range_contains": "checks-0.3.0",
+    "void_status_gate": "checks-0.2.0",
+    "uniqueness_check": "checks-0.3.0",
+    "mapping_table_match": "checks-0.3.0",
+    "conditional_trigger": "checks-0.2.0",
+    "either_or_plan": "checks-0.2.0",
+    "conflict_priority": "checks-0.1.0",
+    "clarification_gap": "checks-0.2.0"
+  },
+  "extractors": {
+    "ocr_fields_v1": "extract-0.3.0",
+    "label_boundary_v1": "extract-0.3.0",
+    "connection_v1": "extract-0.2.0",
+    "occlusion_v1": "extract-0.3.0",
+    "face_view_v1": "extract-0.3.0",
+    "printed_page_v1": "extract-0.3.0",
+    "shape_v1": "extract-0.3.0",
+    "geometry_v1": "extract-0.3.0",
+    "color_v1": "extract-0.3.0",
+    "matrix_v1": "extract-0.3.0",
+    "doc_structure_v1": "extract-0.3.0"
+  },
+  "normalizers": {
+    "nfkc_strip_v1": "norm-0.1.0",
+    "model_v1": "norm-0.1.0",
+    "exact_v1": "norm-0.1.0",
+    "number_v1": "norm-0.1.0",
+    "date_v1": "norm-0.1.0"
+  },
+  "date": {
+    "gregorian_v1": "date-0.1.0"
+  }
+}

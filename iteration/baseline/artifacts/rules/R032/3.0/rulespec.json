@@ -1,0 +1,42 @@
+{
+  "rule_id": "R032",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R032@3.0",
+    "sha256": "2a9b5e9bd8348ad1cfd15fec0332f69814426c64ef15d08b93e64a8dd4fdfd03",
+    "quotes": [
+      "同一包装若出现“仅供室内使用”，不得同时出现“适合室外长期放置”。",
+      "两句均明确可见即判为 reject，不以字号大小决定优先级。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "contradiction",
+      "type": "text_conflict",
+      "pairs": [
+        [
+          "仅供室内使用",
+          "适合室外长期放置"
+        ]
+      ],
+      "reason_code": "contradictory_text",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:text_conflict"
+  ],
+  "clarifications": []
+}

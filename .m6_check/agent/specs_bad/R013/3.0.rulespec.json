@@ -1,0 +1,40 @@
+{
+  "rule_id": "R013",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R013@3.0",
+    "sha256": "f6f96aad468dce5ee2ad4ed434332d4fe4055dda38788701ebc7bceb24cb3212",
+    "quotes": [
+      "包装“材料编号”须为大写 QLAB- 后接恰好 6 位数字，前导零保留。",
+      "字段清晰但格式不符判为 reject。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "label_boundary_v1"
+    },
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "matno_format",
+      "type": "regex_match",
+      "target": "ev.label.material_no",
+      "pattern": "^QLAB-[0-9]{6}$",
+      "reason_code": "material_no_format"
+    }
+  ],
+  "capabilities": [
+    "check:regex_match"
+  ],
+  "clarifications": []
+}

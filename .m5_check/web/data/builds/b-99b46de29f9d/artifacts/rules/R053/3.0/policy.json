@@ -1,0 +1,12 @@
+{
+  "rule_id": "R053",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {},
+  "capabilities": [
+    "check:cross_source_match",
+    "norm:model_v1",
+    "norm:nfkc_strip_v1"
+  ],
+  "clarifications": []
+}

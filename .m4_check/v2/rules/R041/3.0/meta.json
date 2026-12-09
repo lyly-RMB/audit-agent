@@ -1,0 +1,20 @@
+{
+  "rule_id": "R041",
+  "rule_version": "3.0",
+  "artifact_version": "r041-3.0-v1",
+  "title": "双面数值容差",
+  "rule_text_sha256": "98358641eb78714be2dac7543f6dd2a653f523f38bd4c1cd0bbeb853acfe97d3",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "f8aabf9f31e706464aa9c5335df6a88d705daa4610cd0fe565cb1ac401b7afa8"
+}

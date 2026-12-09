@@ -1,0 +1,61 @@
+{
+  "plugin_id": "evidence",
+  "plugin_version": "0.1.0",
+  "input_schema_version": "1.3.1",
+  "metrics": {
+    "rows": 3,
+    "evidence_items": 5,
+    "rows_with_evidence": 3,
+    "citation_valid_rate": 1.0,
+    "material_exists_rate": 1.0,
+    "page_ok_rate": 1.0,
+    "bbox_ok_rate": 1.0,
+    "content_supported_rate": 0.8,
+    "grounded_row_rate": 0.6666666666666666,
+    "grounded_rows": 2,
+    "missing_material": 0,
+    "page_mismatch": 0,
+    "file_missing": 0,
+    "bad_bbox": 0,
+    "content_checked": 5,
+    "content_supported": 4,
+    "content_unsupported": 1,
+    "content_bbox_mismatch": 0,
+    "content_unverifiable": 0
+  },
+  "diagnostics": [
+    {
+      "code": "structure_summary",
+      "detail": {
+        "items": 5,
+        "invalid": 0
+      }
+    },
+    {
+      "code": "content_summary",
+      "detail": {
+        "checked": 5,
+        "supported": 4
+      }
+    },
+    {
+      "code": "content_verification",
+      "detail": "verified against re-extracted facts"
+    }
+  ],
+  "structure_issues": [],
+  "content_issues": [
+    {
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "index": 0,
+      "material_id": "m47acef99ac68f78cf520472cebe2894a",
+      "page_index": 1,
+      "fact": "型号：EDU-999-不存在",
+      "code": "content_not_supported",
+      "detail": "no extracted fact with this text on this material"
+    }
+  ],
+  "errors": [],
+  "command": "evaluate",
+  "inputs_unchanged": true
+}

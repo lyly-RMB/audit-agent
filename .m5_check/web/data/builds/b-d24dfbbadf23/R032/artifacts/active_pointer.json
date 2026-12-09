@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.3.1",
+  "graph_digest": "a64f3075b8678f64932c0087308b1253fb007000cde621872de5c61eae1a8bcf",
+  "engine": {
+    "path": "engine",
+    "sha256": "6538d8338e32793466c3d18a371b388d5276e380986cdc5f25526536ff75ce3b"
+  },
+  "entries": [
+    {
+      "rule_id": "R032",
+      "rule_version": "3.0",
+      "artifact_version": "r032-3.0-v1",
+      "sha256": "30459b9ef5129c3ba25b23841a0697869d7e8aba832cc62e4011b5f79424f949"
+    }
+  ]
+}

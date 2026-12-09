@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>O2 AI 商品审核官 · 本地工作台</title>
+<style>
+  :root { --ink:#1d2330; --mute:#6b7385; --line:#e3e6ee; --ok:#0f9d58; --bad:#c5221f; --warn:#b26a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",system-ui,"Microsoft YaHei",sans-serif; color:var(--ink); background:#f7f8fb; }
+  header { padding:20px 24px 12px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:var(--mute); font-size:13px; }
+  .entries { display:flex; flex-wrap:wrap; gap:8px; padding:12px 24px 8px; }
+  .entry { padding:8px 12px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; font-size:13px; }
+  .entry:hover { border-color:#9aa6c0; }
+  .tabs { display:flex; gap:4px; padding:4px 24px 0; border-bottom:1px solid var(--line); background:#fff; }
+  .tab { padding:10px 14px; cursor:pointer; font-size:14px; color:var(--mute); border-bottom:2px solid transparent; }
+  .tab.active { color:var(--ink); border-bottom-color:#2b5bd7; font-weight:600; }
+  main { padding:16px 24px 40px; }
+  section { display:none; }
+  section.active { display:block; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; margin-bottom:16px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  input, select { padding:6px 8px; border:1px solid var(--line); border-radius:4px; font-size:13px; min-width:180px; }
+  button { padding:6px 12px; border:1px solid #c7cee0; border-radius:4px; background:#fff; cursor:pointer; font-size:13px; }
+  button.primary { background:#2b5bd7; color:#fff; border-color:#2b5bd7; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--mute); font-weight:600; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; }
+  .pill.pass { background:#e6f4ea; color:var(--ok); }
+  .pill.reject { background:#fce8e6; color:var(--bad); }
+  .pill.ambiguous { background:#fff4e5; color:var(--warn); }
+  .pill.error { background:#f1f3f4; color:#5f6368; }
+  .err { border-left:3px solid var(--bad); background:#fff; padding:10px 12px; margin-bottom:12px; display:none; }
+  .err h4 { margin:0 0 4px; font-size:13px; color:var(--bad); }
+  .err p { margin:0; font-size:12px; color:var(--mute); white-space:pre-wrap; }
+  code { background:#f3f4f7; padding:1px 4px; border-radius:3px; font-size:12px; }
+  .mono { font-family:Consolas,monospace; font-size:12px; word-break:break-all; }
+  .figures { display:flex; flex-wrap:wrap; gap:16px; margin:12px 0; }
+  .figure { width:420px; max-width:100%; }
+  .page { position:relative; display:inline-block; border:1px solid var(--line); background:#fff; line-height:0; }
+  .page img { max-width:100%; height:auto; display:block; }
+  .bbox { position:absolute; border:2px solid #e03131; background:rgba(224,49,49,.12); box-sizing:border-box; }
+  .warn { background:#fff4e6; border:1px solid #f08c00; border-radius:6px; padding:10px 12px; margin:8px 0; }
+  .muted { color:var(--mute); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>O2 AI 商品审核官 · 本地工作台</h1>
+  <div class="sub">协议 1.3.1 · 规则 总则 3.0 / B001 3.0+3.1 / R001–R060 · 所有操作走同一服务层，不做假按钮</div>
+</header>
+
+<div class="entries">
+  <div class="entry" data-entry="import">① 导入全部规则</div>
+  <div class="entry" data-entry="single">② 单条真实构建</div>
+  <div class="entry" data-entry="evidence">③ 证据定位</div>
+  <div class="entry" data-entry="activate">④ 候选激活</div>
+  <div class="entry" data-entry="rollback">⑤ 版本回滚</div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" data-tab="rules">规则管理</div>
+  <div class="tab" data-tab="builds">构建状态</div>
+  <div class="tab" data-tab="audits">审核证据</div>
+  <div class="tab" data-tab="compare">版本比较</div>
+  <div class="tab" data-tab="plugins">插件配置</div>
+</div>
+
+<main>
+  <div class="err" id="error-panel">
+    <h4 id="error-title">操作失败</h4>
+    <p id="error-detail"></p>
+  </div>
+
+  <section id="rules" class="active">
+    <div class="card">
+      <div class="row">
+        <button class="primary" id="btn-import">导入全部规则</button>
+        <button id="btn-import-again">重复导入（幂等）</button>
+        <input id="bad-rules" placeholder="粘贴一行坏规则 JSONL 验证行号定位" />
+        <button id="btn-import-bad">导入坏行</button>
+      </div>
+      <div class="muted" id="rules-summary">尚未导入</div>
+      <div id="rules-table"></div>
+    </div>
+    <div class="card">
+      <div class="row">
+        <input id="trace-rule" value="B001" />
+        <input id="trace-version" value="3.0" />
+        <input id="trace-match" value="100 毫米" />
+        <button id="btn-trace">规则原文追溯</button>
+      </div>
+      <div id="trace-out" class="muted">按规则 ID + 版本 + 片段查原文</div>
+    </div>
+  </section>
+
+  <section id="builds">
+    <div class="card">
+      <div class="row">
+        <input id="single-rule" value="B001" />
+        <input id="single-version" value="3.0" />
+        <button class="primary" id="btn-single">单条真实构建</button>
+        <button id="btn-bundle">整包构建（可激活为版本）</button>
+        <button id="btn-batch">批量构建 60 条</button>
+        <input id="batch-limit" placeholder="本次最多构建（模拟中断）" />
+        <button id="btn-resume">续跑</button>
+        <button id="btn-retry">重试</button>
+      </div>
+      <div id="build-summary" class="muted">任务会记录真实 pid 与产物目录</div>
+      <div id="build-items"></div>
+    </div>
+  </section>
+
+  <section id="audits">
+    <div class="card">
+      <div class="row">
+        <button class="primary" id="btn-audit">跑一次审核（绑定活动版本）</button>
+        <input id="audit-id" placeholder="审核 ID（auto 取最新）" />
+        <button id="btn-audit-units">列出单元</button>
+        <input id="unit-id" placeholder="audit_unit_id" />
+        <button id="btn-unit">证据定位</button>
+        <button id="btn-export">导出</button>
+      </div>
+      <div id="audit-summary" class="muted">未运行</div>
+      <div id="audit-units"></div>
+      <div id="unit-detail"></div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="card">
+      <div class="row">
+        <input id="audit-base" placeholder="baseline 审核 ID" />
+        <input id="audit-cand" placeholder="candidate 审核 ID" />
+        <button class="primary" id="btn-compare">对比（标准比较器）</button>
+        <button id="btn-versions">查看活动指针</button>
+        <input id="activate-build" placeholder="要激活的构建 ID（web/data/builds 下）" />
+        <input id="activate-path" placeholder="或填 candidate 目录（iteration\\candidate）" />
+        <button id="btn-activate">候选激活</button>
+        <button id="btn-rollback">版本回滚（回上一版）</button>
+      </div>
+      <div id="compare-out" class="muted">修复 / 新增错误 / 未变化 三集合</div>
+    </div>
+  </section>
+
+  <section id="plugins">
+    <div class="card">
+      <div class="row">
+        <input id="plugin-audit" placeholder="用哪个审核做插件评测（audit ID）" />
+        <button class="primary" id="btn-plugin-run">运行插件套件</button>
+      </div>
+      <div id="plugins-table"></div>
+      <div id="plugins-out" class="muted">禁用的插件不会被启动，其他插件照常出报告</div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

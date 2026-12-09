@@ -1,0 +1,20 @@
+{
+  "rule_id": "R001",
+  "rule_version": "3.0",
+  "artifact_version": "r001-3.0-v1",
+  "title": "包装主视图完整性",
+  "rule_text_sha256": "b0ccc1845c17d0fe31d1a32473274c1c96c96c4be919a784eac90b610496c6b9",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "7c50258052a5dfb1dfb5a2c108669a205f7d17eee9536eb62137edd0373d0199"
+}

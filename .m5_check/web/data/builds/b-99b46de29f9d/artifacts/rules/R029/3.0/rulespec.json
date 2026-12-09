@@ -1,0 +1,40 @@
+{
+  "rule_id": "R029",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R029@3.0",
+    "sha256": "7de9a28d03df67e241f66c4d1188545faedd81e633de8d06b2cdbfd633e4b8dc",
+    "quotes": [
+      "包装正面须恰好出现三个未作废的实心星形标志。",
+      "两枚或四枚均不符合；主面未完整展示时不能认定数量满足。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "shape_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "three_stars",
+      "type": "shape_check",
+      "expect": {
+        "solid_star_count": 3
+      },
+      "reason_code": "star_count_mismatch",
+      "unreadable_reason_code": "shape_unreadable",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:shape_check"
+  ],
+  "clarifications": []
+}

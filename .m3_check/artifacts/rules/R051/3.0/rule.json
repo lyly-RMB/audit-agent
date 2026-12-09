@@ -1,0 +1,18 @@
+{
+  "rule_id": "R051",
+  "version": "3.0",
+  "title": "批次号在允许区间内",
+  "rule_family_id": "F09",
+  "rule_family": "跨材料关系核验",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "包装数字批次号须位于证明给出的数字闭区间内。批次号仅允许非负整数，前导零不影响本条数值比较。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "certificate_pages",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

@@ -1,0 +1,23 @@
+{
+  "added": [
+    "configs/m6_iteration.config.json",
+    "docs/M2_sop_traceability.md",
+    "docs/M6_gaps.md",
+    "scripts/m6_annotate_tests.py",
+    "scripts/m6_clean_env.py",
+    "scripts/m6_iteration.py",
+    "scripts/m6_product_tests.py",
+    "scripts/m6_rebuild_sample.py"
+  ],
+  "removed": [],
+  "changed": [
+    "docs/DELIVERABLES.md",
+    "scripts/m6_package.py",
+    "service/iterate.py",
+    "web/ops.py",
+    "web/server.py",
+    "web/static/app.js",
+    "web/static/index.html"
+  ],
+  "manual_change_count": 15
+}

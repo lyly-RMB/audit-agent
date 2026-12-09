@@ -1,0 +1,20 @@
+{
+  "rule_id": "R004",
+  "rule_version": "3.0",
+  "artifact_version": "r004-3.0-v1",
+  "title": "附签连接关系取证",
+  "rule_text_sha256": "e77e3cb6cc89200132e933f99113d5667ce6413c6ea140aa87fba9cb85e41322",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "3fa68f21e7ee239e56b0c8dfa3858630ff113a9f345696f9a8e7ab500f4323c0"
+}

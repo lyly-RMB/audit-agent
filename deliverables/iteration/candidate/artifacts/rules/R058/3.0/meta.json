@@ -1,0 +1,20 @@
+{
+  "rule_id": "R058",
+  "rule_version": "3.0",
+  "artifact_version": "r058-3.0-v1",
+  "title": "生产日期决定版本",
+  "rule_text_sha256": "1410ff8170a55f31d0b15e6d375ac3b5446c56387063381aa6c8a9c8d62fc2db",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "a448fab7becfa1f170c96dac5d6e63f96773b3eae8e9a89f9b82fd37265ed8f3"
+}

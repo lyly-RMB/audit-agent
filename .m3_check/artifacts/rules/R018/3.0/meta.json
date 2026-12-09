@@ -1,0 +1,20 @@
+{
+  "rule_id": "R018",
+  "rule_version": "3.0",
+  "artifact_version": "r018-3.0-v1",
+  "title": "双语字段成对",
+  "rule_text_sha256": "17da9fd57ffe29a92c3edcd7a2d5b1d2b2fe0e145da104d2bf6230535679d021",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "8339230259783318891163a3660ceb0e48dd1e432120148e54f236180eb832eb"
+}

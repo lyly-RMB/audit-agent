@@ -1,0 +1,1 @@
+{"rule_id": "R023", "version": "3.0", "rule_text": "标签同时承载型号和材料编号时，两字段都不得被任务标明的开封切线穿过。切线只穿过空白边缘可接受。", "source_type": "official_rules_pack", "title": ""}

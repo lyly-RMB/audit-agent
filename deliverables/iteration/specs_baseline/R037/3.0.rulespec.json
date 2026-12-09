@@ -1,0 +1,47 @@
+{
+  "rule_id": "R037",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R037@3.0",
+    "sha256": "19913fa1abe3248110ca8e042c745fae0f9b92357f415f7628bdb90b22e334ee",
+    "quotes": [
+      "包装容量与 declared_capacity_ml 须一致，允许 1 L 等于 1000 mL 的换算，不允许其他单位或额外误差。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "capacity",
+      "type": "unit_convert_compare",
+      "left": "ev.pkg.capacity",
+      "right": "meta.declared_capacity_ml",
+      "units": {
+        "mL": 1,
+        "L": 1000,
+        "ml": 1,
+        "l": 1000
+      },
+      "target_unit": "mL",
+      "relations": [
+        "eq"
+      ],
+      "reason_code": "capacity_mismatch",
+      "format_reason_code": "capacity_unit_invalid"
+    }
+  ],
+  "capabilities": [
+    "check:unit_convert_compare"
+  ],
+  "clarifications": []
+}

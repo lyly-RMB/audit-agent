@@ -1,0 +1,509 @@
+{
+  "public_units": 64,
+  "rules_with_public_units": 11,
+  "rules_without_public_units": 50,
+  "rules_contrast_ready": 11,
+  "base_version_q": {
+    "3.0": 1.0,
+    "3.1": 1.0
+  },
+  "advanced_q_mean_on_verified": 0.975,
+  "advanced_contrast_all_correct_on_verified": 0.9,
+  "verified_40_block": {
+    "base": 20.0,
+    "advanced": 3.2,
+    "total": 23.2,
+    "note": "只统计有公开单元的规则；剩余 50 条按 0 计，因此是下限"
+  },
+  "full_40_block_if_unverified_perfect": 39.8667,
+  "rules": [
+    {
+      "rule_id": "B001",
+      "public_units": 20,
+      "correct": 20,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R001",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R002",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R003",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R004",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R005",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R006",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R007",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R008",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R009",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R010",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R011",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R012",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R013",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R014",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R015",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R016",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R017",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R018",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R019",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R020",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R021",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R022",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R023",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R024",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R025",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R026",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R027",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R028",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R029",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R030",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R031",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R032",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R033",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R034",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R035",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R036",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R037",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R038",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R039",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R040",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R041",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R042",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R043",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R044",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R045",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R046",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R047",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R048",
+      "public_units": 4,
+      "correct": 4,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R049",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R050",
+      "public_units": 8,
+      "correct": 8,
+      "q": 1.0,
+      "contrast_ready": true,
+      "all_correct": true
+    },
+    {
+      "rule_id": "R051",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R052",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R053",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R054",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R055",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R056",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R057",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R058",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R059",
+      "public_units": 0,
+      "correct": 0,
+      "q": null,
+      "contrast_ready": false,
+      "all_correct": false
+    },
+    {
+      "rule_id": "R060",
+      "public_units": 4,
+      "correct": 3,
+      "q": 0.75,
+      "contrast_ready": true,
+      "all_correct": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "rule_id": "R034",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R034@3.0",
+    "sha256": "9b014993e212b2cb23c521ef55b1950e8b49bc1e6483a4a80884b641ae759f4a",
+    "quotes": [
+      "申报可在收纳状态拆卸的商品，说明须同时给出“使用时不可拆卸”和“收纳时可拆卸”。",
+      "缺失任一条件或将两条件互换不符合。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "paired",
+      "type": "paired_conditions",
+      "texts": [
+        "使用时不可拆卸",
+        "收纳时可拆卸"
+      ],
+      "condition_field": "meta.scenario.can_disassemble_in_storage",
+      "reason_code": "paired_condition_missing",
+      "condition_unknown_code": "condition_unknown",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:paired_conditions"
+  ],
+  "clarifications": []
+}

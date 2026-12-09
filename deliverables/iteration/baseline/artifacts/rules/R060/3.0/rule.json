@@ -1,0 +1,18 @@
+{
+  "rule_id": "R060",
+  "version": "3.0",
+  "title": "未定义阈值处理",
+  "rule_family_id": "F10",
+  "rule_family": "适用条件与规则边界",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "较小的练习盒可以把型号放在附签上，其他练习盒须把型号放在外包装。本规则及任务附件未定义“较小”的尺寸范围或判别方法。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "tag_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

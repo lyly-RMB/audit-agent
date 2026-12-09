@@ -1,0 +1,18 @@
+{
+  "rule_id": "R006",
+  "version": "3.0",
+  "title": "可变信息使用实拍证据",
+  "rule_family_id": "F01",
+  "rule_family": "实拍证据完整性",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "批次号和序列号只能由实拍图作为本任务证据。若材料仅包含标为设计稿或渲染图的文件，判为 reject；文件来源类型未知判为 ambiguous。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "certificate_pages",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

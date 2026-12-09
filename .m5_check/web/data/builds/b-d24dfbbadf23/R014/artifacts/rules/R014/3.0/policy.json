@@ -1,0 +1,12 @@
+{
+  "rule_id": "R014",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {},
+  "capabilities": [
+    "check:regex_match",
+    "check:date_valid",
+    "date:gregorian_v1"
+  ],
+  "clarifications": []
+}

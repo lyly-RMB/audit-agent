@@ -1,0 +1,44 @@
+{
+  "rule_id": "R023",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R023@3.0",
+    "sha256": "76847d4eda6b5c41f884202c66b2044d2b70acde63c913c609ec091e44e75587",
+    "quotes": [
+      "标签同时承载型号和材料编号时，两字段都不得被任务标明的开封切线穿过。",
+      "切线只穿过空白边缘可接受。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    },
+    {
+      "need": "geometry_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "cut_line",
+      "type": "cut_line_cross",
+      "targets": [
+        "ev.label.model",
+        "ev.label.material_no"
+      ],
+      "reason_code": "field_crossed_by_cut_line",
+      "unknown_code": "cut_line_undecidable",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:cut_line_cross"
+  ],
+  "clarifications": []
+}

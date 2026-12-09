@@ -1,0 +1,18 @@
+{
+  "rule_id": "R058",
+  "version": "3.0",
+  "title": "生产日期决定版本",
+  "rule_family_id": "F10",
+  "rule_family": "适用条件与规则边界",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "生产日期早于 2026-01-01 时型号前缀要求 OLD-，当天及之后要求 NEW-。前缀大小写精确比较，不按审核日期选版本。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "tag_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

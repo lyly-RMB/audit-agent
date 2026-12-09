@@ -1,0 +1,12 @@
+{
+  "rule_id": "R048",
+  "rule_version": "3.0",
+  "general_policy_version": "3.0",
+  "thresholds": {},
+  "capabilities": [
+    "check:conditional_trigger",
+    "check:date_interval_contains",
+    "date:gregorian_v1"
+  ],
+  "clarifications": []
+}

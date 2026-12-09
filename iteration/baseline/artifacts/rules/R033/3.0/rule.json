@@ -1,0 +1,17 @@
+{
+  "rule_id": "R033",
+  "version": "3.0",
+  "title": "步骤顺序明确",
+  "rule_family_id": "F06",
+  "rule_family": "警示与说明内容",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "组装说明须按顺序标明“1 连接底座”“2 固定主体”“3 检查连接”。步骤缺失、重复编号或次序颠倒不符合。",
+  "material_role_candidates": [
+    "package_photos",
+    "instruction_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

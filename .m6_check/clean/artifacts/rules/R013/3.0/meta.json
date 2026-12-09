@@ -1,0 +1,20 @@
+{
+  "rule_id": "R013",
+  "rule_version": "3.0",
+  "artifact_version": "r013-3.0-v1",
+  "title": "练习材料编号格式",
+  "rule_text_sha256": "f6f96aad468dce5ee2ad4ed434332d4fe4055dda38788701ebc7bceb24cb3212",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "93d25b5e8e9a45b4ea36104cde14085e488e12eb1f4182afdf6bd3c2fce43f96"
+}

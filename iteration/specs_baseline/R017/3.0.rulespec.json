@@ -1,0 +1,59 @@
+{
+  "rule_id": "R017",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R017@3.0",
+    "sha256": "f3fce8286fe2e0853076f3d161b8a0e2ad44264ed6b9c5b36df52b75e525d6d1",
+    "quotes": [
+      "标签同时给出“启用日”和“截止日”时，两者须为合法日期且启用日不晚于截止日。",
+      "只给出一端不满足要求。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "valid_fields",
+      "type": "field_present",
+      "fields": [
+        "ev.pkg.valid_from",
+        "ev.pkg.valid_to"
+      ],
+      "reason_code": "valid_date_missing",
+      "unreadable_reason_code": "valid_date_unreadable"
+    },
+    {
+      "id": "valid_dates",
+      "type": "date_valid",
+      "targets": [
+        "ev.pkg.valid_from",
+        "ev.pkg.valid_to"
+      ],
+      "reason_code": "valid_date_invalid"
+    },
+    {
+      "id": "valid_order",
+      "type": "date_order",
+      "start": "ev.pkg.valid_from",
+      "end": "ev.pkg.valid_to",
+      "reason_code": "valid_date_order_invalid"
+    }
+  ],
+  "capabilities": [
+    "check:field_present",
+    "check:date_valid",
+    "date:gregorian_v1",
+    "check:date_order"
+  ],
+  "clarifications": []
+}

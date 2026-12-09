@@ -1,0 +1,16 @@
+{
+  "rule_id": "R047",
+  "version": "3.0",
+  "title": "文件版本与申报一致",
+  "rule_family_id": "F08",
+  "rule_family": "证明文件结构与时效",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "证明文件“版本”须与 required_document_version 完全一致。版本高低不自动代表可替代，不允许用更新版本自行覆盖指定版本。",
+  "material_role_candidates": [
+    "certificate_pages",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

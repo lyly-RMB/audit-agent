@@ -1,0 +1,52 @@
+{
+  "rule_id": "R049",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R049@3.0",
+    "sha256": "04585d3cb681c8fb1487c5e83ee25fbf7ef92da6b76bc219143f49ad725d5317",
+    "quotes": [
+      "包装、证明首页和商品申报的材料编号须三方一致。",
+      "仅任意两方一致不能满足本条。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "doc_structure_v1"
+    },
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "label_vs_cert",
+      "type": "cross_source_match",
+      "left": "ev.label.material_no",
+      "right": "ev.cert.material_no",
+      "normalizer": "nfkc_strip_v1",
+      "reason_code": "material_no_mismatch",
+      "decisive": true
+    },
+    {
+      "id": "label_vs_declared",
+      "type": "cross_source_match",
+      "left": "ev.label.material_no",
+      "right": "meta.declared_material_number",
+      "normalizer": "nfkc_strip_v1",
+      "reason_code": "material_no_mismatch",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:cross_source_match",
+    "norm:nfkc_strip_v1"
+  ],
+  "clarifications": []
+}

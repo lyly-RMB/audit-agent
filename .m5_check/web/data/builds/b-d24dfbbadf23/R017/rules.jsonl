@@ -1,0 +1,1 @@
+{"rule_id": "R017", "version": "3.0", "rule_text": "标签同时给出“启用日”和“截止日”时，两者须为合法日期且启用日不晚于截止日。只给出一端不满足要求。", "source_type": "official_rules_pack", "title": ""}

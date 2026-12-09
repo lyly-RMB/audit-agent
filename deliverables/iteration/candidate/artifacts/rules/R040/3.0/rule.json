@@ -1,0 +1,17 @@
+{
+  "rule_id": "R040",
+  "version": "3.0",
+  "title": "部件比例总和",
+  "rule_family_id": "F07",
+  "rule_family": "参数与数值关系",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "包装声明的三类练习填充物百分比须均在 0 至 100 之间，且合计恰好为 100%。不允许把缺失值当作零。",
+  "material_role_candidates": [
+    "package_photos",
+    "instruction_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

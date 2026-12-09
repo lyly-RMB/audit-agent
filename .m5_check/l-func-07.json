@@ -1,0 +1,68 @@
+{
+  "plugin_id": "conclusion",
+  "plugin_version": "0.1.0",
+  "input_schema_version": "1.3.1",
+  "metrics": {
+    "all": 64,
+    "correct": 63,
+    "accuracy": 0.984375,
+    "machine_review_rate": 0.796875,
+    "machine_accuracy": 1.0,
+    "correct_decisive_coverage": 0.9807692307692307,
+    "quality": 0.9832932692307691,
+    "error": 0,
+    "missing": 0,
+    "invalid": 1,
+    "extraneous": 0,
+    "label_only_accuracy": 0.984375,
+    "applicability_accuracy": 0.984375,
+    "outcomes_breakdown": {
+      "pass": 24,
+      "reject": 27,
+      "ambiguous": 12,
+      "error": 0,
+      "invalid": 1,
+      "missing": 0
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "label_confusion_matrix",
+      "detail": {
+        "pass": {
+          "pass": 24,
+          "reject": 0,
+          "ambiguous": 0,
+          "error": 0,
+          "invalid": 0,
+          "missing": 0
+        },
+        "reject": {
+          "pass": 0,
+          "reject": 27,
+          "ambiguous": 0,
+          "error": 0,
+          "invalid": 1,
+          "missing": 0
+        },
+        "ambiguous": {
+          "pass": 0,
+          "reject": 0,
+          "ambiguous": 12,
+          "error": 0,
+          "invalid": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "code": "incorrect_ids",
+      "detail": [
+        "u43262e78e45325ad844bb28d7b4613dd"
+      ]
+    }
+  ],
+  "errors": [],
+  "command": "evaluate",
+  "inputs_unchanged": true
+}

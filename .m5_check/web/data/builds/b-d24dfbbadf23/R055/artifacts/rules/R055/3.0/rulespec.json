@@ -1,0 +1,51 @@
+{
+  "rule_id": "R055",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R055@3.0",
+    "sha256": "c3d8a48b2137ba236ef9d059f0fbb2a52f831e4de50cf873adc57b5016895445",
+    "quotes": [
+      "仅当 category 为“桌面灯”且 power_mode 为“可充电”时，包装须包含“充电前阅读说明”。",
+      "其他明确类别或供电方式不适用（label=pass，applicability=not_applicable）。"
+    ]
+  },
+  "applicability": {
+    "all": [
+      {
+        "field": "metadata.category",
+        "op": "eq",
+        "value": "桌面灯"
+      },
+      {
+        "field": "metadata.power_mode",
+        "op": "eq",
+        "value": "可充电"
+      }
+    ],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "charging_warning",
+      "type": "exact_text_present",
+      "texts": [
+        "充电前阅读说明"
+      ],
+      "reason_code": "charging_warning_missing",
+      "unreadable_reason_code": "text_unreadable",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:exact_text_present"
+  ],
+  "clarifications": []
+}

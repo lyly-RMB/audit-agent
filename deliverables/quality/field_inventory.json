@@ -1,0 +1,1047 @@
+{
+  "tasks": null,
+  "fields": {
+    "carrier.connection": {
+      "count": 7,
+      "readability": {
+        "readable": 7
+      }
+    },
+    "carrier.kind": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "cert.component_table": {
+      "count": 8,
+      "readability": {
+        "readable": 8
+      }
+    },
+    "cert.component_table_unreadable": {
+      "count": 3,
+      "readability": {
+        "readable": 3
+      }
+    },
+    "cert.covered_model": {
+      "count": 32,
+      "readability": {
+        "readable": 20,
+        "unreadable": 8,
+        "absent": 4
+      }
+    },
+    "cert.material_no": {
+      "count": 32,
+      "readability": {
+        "readable": 20,
+        "unreadable": 8,
+        "absent": 4
+      }
+    },
+    "cert.party": {
+      "count": 32,
+      "readability": {
+        "absent": 24,
+        "unreadable": 8
+      }
+    },
+    "cert.valid_from": {
+      "count": 32,
+      "readability": {
+        "readable": 24,
+        "unreadable": 4,
+        "absent": 4
+      }
+    },
+    "cert.valid_to": {
+      "count": 32,
+      "readability": {
+        "readable": 24,
+        "unreadable": 4,
+        "absent": 4
+      }
+    },
+    "cert.version": {
+      "count": 32,
+      "readability": {
+        "absent": 24,
+        "unreadable": 8
+      }
+    },
+    "cert.void": {
+      "count": 32,
+      "readability": {
+        "readable": 32
+      }
+    },
+    "color.blob": {
+      "count": 1075,
+      "readability": {
+        "readable": 1075
+      }
+    },
+    "color.blob_count": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "color.mode": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "color.saturated_ratio": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "face.back.nominal_weight": {
+      "count": 3,
+      "readability": {
+        "readable": 3
+      }
+    },
+    "face.back.present": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "face.front.material_no": {
+      "count": 29,
+      "readability": {
+        "readable": 29
+      }
+    },
+    "face.front.model": {
+      "count": 29,
+      "readability": {
+        "readable": 29
+      }
+    },
+    "face.front.nominal_weight": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "face.front.present": {
+      "count": 57,
+      "readability": {
+        "readable": 57
+      }
+    },
+    "geometry.cut_line_count": {
+      "count": 93,
+      "readability": {
+        "readable": 93
+      }
+    },
+    "geometry.face_edges": {
+      "count": 93,
+      "readability": {
+        "readable": 93
+      }
+    },
+    "geometry.frame_present": {
+      "count": 93,
+      "readability": {
+        "readable": 93
+      }
+    },
+    "geometry.standard_view": {
+      "count": 93,
+      "readability": {
+        "readable": 93
+      }
+    },
+    "label.boundary": {
+      "count": 54,
+      "readability": {
+        "readable": 54
+      }
+    },
+    "label.material_no": {
+      "count": 54,
+      "readability": {
+        "absent": 24,
+        "readable": 29,
+        "unreadable": 1
+      }
+    },
+    "label.model": {
+      "count": 54,
+      "readability": {
+        "readable": 26,
+        "absent": 22,
+        "unreadable": 6
+      }
+    },
+    "label.void": {
+      "count": 54,
+      "readability": {
+        "readable": 54
+      }
+    },
+    "material.page": {
+      "count": 93,
+      "readability": {
+        "readable": 93
+      }
+    },
+    "matrix.cell": {
+      "count": 36,
+      "readability": {
+        "readable": 36
+      }
+    },
+    "occlusion.batch_no": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "occlusion.block": {
+      "count": 15,
+      "readability": {
+        "readable": 15
+      }
+    },
+    "occlusion.block_count": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "occlusion.compat_models": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "occlusion.main_model": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "occlusion.material_no": {
+      "count": 30,
+      "readability": {
+        "readable": 30
+      }
+    },
+    "occlusion.model": {
+      "count": 32,
+      "readability": {
+        "readable": 32
+      }
+    },
+    "occlusion.nominal_weight": {
+      "count": 8,
+      "readability": {
+        "readable": 8
+      }
+    },
+    "occlusion.text": {
+      "count": 5,
+      "readability": {
+        "readable": 5
+      }
+    },
+    "pkg.adjustable_height": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.batch": {
+      "count": 53,
+      "readability": {
+        "absent": 49,
+        "readable": 3,
+        "unreadable": 1
+      }
+    },
+    "pkg.capacity": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.claim_url": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.compat_models": {
+      "count": 53,
+      "readability": {
+        "absent": 49,
+        "readable": 4
+      }
+    },
+    "pkg.component_models": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.contents": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.filler_a": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.filler_b": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.filler_c": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.gross_weight": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.main_model": {
+      "count": 53,
+      "readability": {
+        "absent": 49,
+        "readable": 3,
+        "unreadable": 1
+      }
+    },
+    "pkg.net_weight": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.nominal_weight": {
+      "count": 53,
+      "readability": {
+        "absent": 45,
+        "readable": 7,
+        "unreadable": 1
+      }
+    },
+    "pkg.product_name": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.product_name_en": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.production_date": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.quantity": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.serial": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.specification": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.valid_from": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.valid_to": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "pkg.version": {
+      "count": 53,
+      "readability": {
+        "absent": 53
+      }
+    },
+    "printed_page.number": {
+      "count": 32,
+      "readability": {
+        "unreadable": 32
+      }
+    },
+    "printed_page.readable": {
+      "count": 32,
+      "readability": {
+        "readable": 32
+      }
+    },
+    "shape.circle": {
+      "count": 203,
+      "readability": {
+        "readable": 203
+      }
+    },
+    "shape.circle_hollow": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.dot": {
+      "count": 4,
+      "readability": {
+        "readable": 4
+      }
+    },
+    "shape.dot_inside": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.dot_outside": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.hollow_circle_empty": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.solid_star": {
+      "count": 79,
+      "readability": {
+        "readable": 79
+      }
+    },
+    "shape.solid_star_count": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.square_count": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.triangle_count": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "shape.triangle_present": {
+      "count": 61,
+      "readability": {
+        "readable": 61
+      }
+    },
+    "text.line": {
+      "count": 214,
+      "readability": {
+        "readable": 214
+      }
+    }
+  },
+  "fields_by_rule": {
+    "B001@3.0": [
+      "carrier.connection",
+      "carrier.kind",
+      "cert.covered_model",
+      "cert.material_no",
+      "cert.party",
+      "cert.valid_from",
+      "cert.valid_to",
+      "cert.version",
+      "cert.void",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.material_no",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.material_no",
+      "occlusion.model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "printed_page.number",
+      "printed_page.readable",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "B001@3.1": [
+      "carrier.connection",
+      "carrier.kind",
+      "cert.covered_model",
+      "cert.material_no",
+      "cert.party",
+      "cert.valid_from",
+      "cert.valid_to",
+      "cert.version",
+      "cert.void",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.material_no",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.material_no",
+      "occlusion.model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "printed_page.number",
+      "printed_page.readable",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R005@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.material_no",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.material_no",
+      "occlusion.model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R010@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.compat_models",
+      "occlusion.main_model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R014@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.batch_no",
+      "occlusion.block",
+      "occlusion.block_count",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R021@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.material_no",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.material_no",
+      "occlusion.model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R026@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "shape.circle_hollow",
+      "shape.dot",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present"
+    ],
+    "R035@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "material.page",
+      "occlusion.block_count",
+      "occlusion.text",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R041@3.0": [
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.back.nominal_weight",
+      "face.back.present",
+      "face.front.nominal_weight",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.nominal_weight",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ],
+    "R048@3.0": [
+      "cert.covered_model",
+      "cert.material_no",
+      "cert.party",
+      "cert.valid_from",
+      "cert.valid_to",
+      "cert.version",
+      "cert.void",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "material.page",
+      "printed_page.number",
+      "printed_page.readable",
+      "text.line"
+    ],
+    "R050@3.0": [
+      "cert.component_table",
+      "cert.component_table_unreadable",
+      "cert.covered_model",
+      "cert.material_no",
+      "cert.party",
+      "cert.valid_from",
+      "cert.valid_to",
+      "cert.version",
+      "cert.void",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "material.page",
+      "matrix.cell",
+      "printed_page.number",
+      "printed_page.readable",
+      "text.line"
+    ],
+    "R060@3.0": [
+      "carrier.connection",
+      "carrier.kind",
+      "color.blob",
+      "color.blob_count",
+      "color.mode",
+      "color.saturated_ratio",
+      "face.front.model",
+      "face.front.present",
+      "geometry.cut_line_count",
+      "geometry.face_edges",
+      "geometry.frame_present",
+      "geometry.standard_view",
+      "label.boundary",
+      "label.material_no",
+      "label.model",
+      "label.void",
+      "material.page",
+      "occlusion.block",
+      "occlusion.block_count",
+      "occlusion.model",
+      "pkg.adjustable_height",
+      "pkg.batch",
+      "pkg.capacity",
+      "pkg.claim_url",
+      "pkg.compat_models",
+      "pkg.component_models",
+      "pkg.contents",
+      "pkg.filler_a",
+      "pkg.filler_b",
+      "pkg.filler_c",
+      "pkg.gross_weight",
+      "pkg.main_model",
+      "pkg.net_weight",
+      "pkg.nominal_weight",
+      "pkg.product_name",
+      "pkg.product_name_en",
+      "pkg.production_date",
+      "pkg.quantity",
+      "pkg.serial",
+      "pkg.specification",
+      "pkg.valid_from",
+      "pkg.valid_to",
+      "pkg.version",
+      "shape.circle",
+      "shape.circle_hollow",
+      "shape.dot_inside",
+      "shape.dot_outside",
+      "shape.hollow_circle_empty",
+      "shape.solid_star_count",
+      "shape.square_count",
+      "shape.triangle_count",
+      "shape.triangle_present",
+      "text.line"
+    ]
+  }
+}

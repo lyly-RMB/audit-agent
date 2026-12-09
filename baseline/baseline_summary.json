@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-12-05T13:10:38.889597+00:00",
+  "files": 181,
+  "bytes": 836706,
+  "manifest": "baseline/source_manifest.csv",
+  "note": "本机未安装 git；这份清单就是 diff 依据，改动数=与清单不同的文件数"
+}

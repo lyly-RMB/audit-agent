@@ -1,0 +1,20 @@
+{
+  "rule_id": "R032",
+  "rule_version": "3.0",
+  "artifact_version": "r032-3.0-v1",
+  "title": "限制性文案不得自相矛盾",
+  "rule_text_sha256": "2a9b5e9bd8348ad1cfd15fec0332f69814426c64ef15d08b93e64a8dd4fdfd03",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "ba7006b0d40bf7621f6d22e1f38b0cb1179e2470b9f7827aeb6fdb86cb9ea4e8"
+}

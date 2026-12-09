@@ -1,0 +1,37 @@
+{
+  "added": [
+    "docs/M6_rule_review.md",
+    "scripts/m6_rule_review_dump.py"
+  ],
+  "removed": [],
+  "changed": [
+    "core/capabilities.py",
+    "core/checks/parts.py",
+    "core/checks/parts_m3.py",
+    "core/decider.py",
+    "core/extractors/doc_structure_v1.py",
+    "core/extractors/label_boundary_v1.py",
+    "core/extractors/ocr_fields_v1.py",
+    "core/extractors/pipeline.py",
+    "core/perception/fields.py",
+    "core/rulespec.py",
+    "docs/DELIVERABLES.md",
+    "docs/M5_product.md",
+    "docs/M6_quality.md",
+    "ledger/60_build_ledger.csv",
+    "ledger/ledger_summary.json",
+    "scripts/m3_gen_specs.py",
+    "scripts/m3_part_tests.py",
+    "scripts/m5_web_tests.py",
+    "scripts/m6_package.py",
+    "scripts/m6_product_tests.py",
+    "specs/R001/3.0.rulespec.json",
+    "specs/R018/3.0.rulespec.json",
+    "specs/R056/3.0.rulespec.json",
+    "web/ops.py",
+    "web/server.py",
+    "web/static/app.js",
+    "web/static/index.html"
+  ],
+  "manual_change_count": 29
+}

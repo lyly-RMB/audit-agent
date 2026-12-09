@@ -1,0 +1,20 @@
+{
+  "rule_id": "R019",
+  "rule_version": "3.0",
+  "artifact_version": "r019-3.0-v1",
+  "title": "主型号位于包装正面",
+  "rule_text_sha256": "7112e252c45361ed75d0c64b04f9645a6ebb8b6e86c93a998f796b9acd2b2072",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "040a9117f8c3cf4ab237aac22cf373210103f2d48588bddfaba2b7df89672046"
+}

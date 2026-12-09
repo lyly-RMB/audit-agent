@@ -1,0 +1,41 @@
+{
+  "rule_id": "R025",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R025@3.0",
+    "sha256": "1bcb9bf289788923816b51cc7d201a14cf0a1ee92013079d5b7781e0fd4076e0",
+    "quotes": [
+      "申报使用“圆标”的包装须展示一个闭合空心圆，圆内不得有文字。",
+      "实心圆或明显未闭合圆弧不符合；遮挡无法确认判为 ambiguous。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "shape_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "hollow_circle",
+      "type": "shape_check",
+      "expect": {
+        "circle_hollow": 1,
+        "hollow_circle_empty": true
+      },
+      "reason_code": "hollow_circle_invalid",
+      "unreadable_reason_code": "shape_unreadable",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:shape_check"
+  ],
+  "clarifications": []
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.3.1",
+  "plugins": [
+    {
+      "plugin_id": "conclusion",
+      "entry": "plugins.conclusion:evaluate",
+      "plugin_version": "0.1.0",
+      "purpose": "结论质量：A/U/Q/M 与错误分类计数",
+      "enabled": true
+    },
+    {
+      "plugin_id": "evidence",
+      "entry": "plugins.evidence:evaluate",
+      "plugin_version": "0.1.0",
+      "purpose": "证据依据：引用结构校验与内容支持核验分开报告",
+      "enabled": true
+    }
+  ]
+}

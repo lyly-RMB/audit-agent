@@ -1,0 +1,38 @@
+{
+  "rule_id": "R016",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R016@3.0",
+    "sha256": "219d5f17183af3301335021df6bc6d8ddc70d0d9dcdea7892f1572828c9906a9",
+    "quotes": [
+      "包装“支持地址”须以 https:// 开头并具有非空主机名。",
+      "只印二维码而无可见地址文字不满足本条；不要求联网访问。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "claim_url",
+      "type": "regex_match",
+      "target": "ev.pkg.claim_url",
+      "pattern": "^https://[^\\s/?#]+",
+      "reason_code": "claim_url_invalid",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:regex_match"
+  ],
+  "clarifications": []
+}

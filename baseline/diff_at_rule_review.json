@@ -1,0 +1,19 @@
+{
+  "added": [
+    "docs/M6_rule_review.md",
+    "scripts/m6_rule_review_dump.py"
+  ],
+  "removed": [],
+  "changed": [
+    "core/checks/parts_m3.py",
+    "docs/DELIVERABLES.md",
+    "docs/M6_quality.md",
+    "ledger/60_build_ledger.csv",
+    "ledger/ledger_summary.json",
+    "scripts/m3_gen_specs.py",
+    "scripts/m3_part_tests.py",
+    "scripts/m6_package.py",
+    "specs/R001/3.0.rulespec.json"
+  ],
+  "manual_change_count": 11
+}

@@ -1,0 +1,18 @@
+{
+  "rule_id": "R057",
+  "version": "3.0",
+  "title": "两种方案择一完整满足",
+  "rule_family_id": "F10",
+  "rule_family": "适用条件与规则边界",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "材料编号可选择“包装上可见”或“固定附签上可见且连接关系明确”两种方案。任一方案完整满足即可，不得拼接两个不完整方案。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "tag_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

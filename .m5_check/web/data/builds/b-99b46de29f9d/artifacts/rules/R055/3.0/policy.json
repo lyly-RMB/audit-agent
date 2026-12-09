@@ -1,0 +1,10 @@
+{
+  "rule_id": "R055",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {},
+  "capabilities": [
+    "check:exact_text_present"
+  ],
+  "clarifications": []
+}

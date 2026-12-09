@@ -1,0 +1,1 @@
+{"schema_version": "1.3.1", "plugins": [{"plugin_id": "probe_boom", "entry": "plugins.probes.boom:evaluate", "plugin_version": "0.0.1", "enabled": true}, {"plugin_id": "conclusion", "entry": "plugins.conclusion:evaluate", "plugin_version": "0.1.0", "enabled": true}]}

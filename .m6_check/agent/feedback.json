@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.1",
+  "feedback_id": "fb-agent-upgrade",
+  "base_artifact_sha256": "23f374c9668c0d7172a7a485d20d17ed27608e4b561d4997baa72faf36795a98",
+  "items": [
+    {
+      "packet_id": "p-op-r056",
+      "audit_unit_id": "u-r056-agent",
+      "teacher_proposal": "数量不是正整数时应判 ambiguous，适用条件 op 应为 gt_positive_int。",
+      "teacher_source": "agent-upgrade"
+    },
+    {
+      "packet_id": "p-app-r018",
+      "audit_unit_id": "u-r018-agent",
+      "teacher_proposal": "本规则仅适用标为双语版的包装，适用条件应加 language_mode eq 双语。",
+      "teacher_source": "agent-upgrade"
+    },
+    {
+      "packet_id": "p-op-ungrounded",
+      "audit_unit_id": "u-r056-agent",
+      "teacher_proposal": "op 应改为 le。",
+      "teacher_source": "agent-upgrade"
+    },
+    {
+      "packet_id": "p-invent",
+      "audit_unit_id": "u-r056-agent",
+      "teacher_proposal": "阈值应改为 999 毫米。",
+      "teacher_source": "agent-upgrade"
+    },
+    {
+      "packet_id": "p-label",
+      "audit_unit_id": "u-r018-agent",
+      "teacher_proposal": "这条判 pass。",
+      "teacher_source": "agent-upgrade"
+    }
+  ]
+}

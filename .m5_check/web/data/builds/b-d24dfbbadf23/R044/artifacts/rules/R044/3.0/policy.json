@@ -1,0 +1,13 @@
+{
+  "rule_id": "R044",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {},
+  "capabilities": [
+    "check:date_valid",
+    "date:gregorian_v1",
+    "check:date_order",
+    "check:date_interval_contains"
+  ],
+  "clarifications": []
+}

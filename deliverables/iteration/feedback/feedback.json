@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.3.1",
+  "feedback_id": "fb-m6-01",
+  "base_artifact_sha256": "1b40ced87a6f9f035138676e1ce01f106233ba1384b747d31b98105449d9554a",
+  "items": [
+    {
+      "packet_id": "p-accept-threshold",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "规则正文写明包装最长边不小于 100 毫米时标签须在外包装上，请把载体阈值改为 100 毫米。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 1 条"
+    },
+    {
+      "packet_id": "p-bad-80",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "这条应判 reject：外包装与标签距离小于 80 毫米，不满足要求。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 2 条"
+    },
+    {
+      "packet_id": "p-bad-115",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "建议把阈值改为 115 毫米，留出安全余量。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 3 条"
+    },
+    {
+      "packet_id": "p-bad-r041",
+      "audit_unit_id": "u14129f61966bfaacbad5c11c46f15163",
+      "teacher_proposal": "R041 标称重量允许误差应改为 0.05 kg。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 4 条"
+    },
+    {
+      "packet_id": "p-nochange-31",
+      "audit_unit_id": "uc6adebe94d8dd1bbe360263760a4bdd0",
+      "teacher_proposal": "3.1 版本按 80 毫米执行，现有产物正确，无需改动。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 5 条"
+    },
+    {
+      "packet_id": "p-label-only",
+      "audit_unit_id": "u0327676440894e14d6e7b8d7642f0d09",
+      "teacher_proposal": "这条我判 pass，建议直接改成 pass。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 6 条"
+    },
+    {
+      "packet_id": "p-unknown-unit",
+      "audit_unit_id": "u-not-in-this-batch",
+      "teacher_proposal": "阈值应改为 100 毫米。",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 7 条"
+    },
+    {
+      "packet_id": "p-empty",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "   ",
+      "teacher_source": "教师反馈批次 fb-m6-01 / 第 8 条"
+    }
+  ]
+}

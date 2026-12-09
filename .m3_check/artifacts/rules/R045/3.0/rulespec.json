@@ -1,0 +1,43 @@
+{
+  "rule_id": "R045",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R045@3.0",
+    "sha256": "e70aee7c40be5ac4bcb97e8d95725e2ed109ff504b1904bcc735b1802d177bbc",
+    "quotes": [
+      "证明文件“覆盖型号”须逐项列出完整型号并包含 declared_model。",
+      "通配符、系列名和“全部型号”不满足要求。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "doc_structure_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "coverage",
+      "type": "set_coverage",
+      "source": "ev.cert.covered_model",
+      "contains": "meta.declared_model",
+      "normalizer": "model_v1",
+      "reject_wildcards": true,
+      "reason_code": "declared_model_not_covered",
+      "wildcard_reason_code": "coverage_wildcard",
+      "empty_reason_code": "coverage_empty",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:set_coverage",
+    "norm:model_v1"
+  ],
+  "clarifications": []
+}

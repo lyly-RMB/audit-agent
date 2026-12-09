@@ -1,0 +1,12 @@
+{
+  "rule_id": "R022",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {
+    "carrier": 80
+  },
+  "capabilities": [
+    "check:carrier_by_edge"
+  ],
+  "clarifications": []
+}

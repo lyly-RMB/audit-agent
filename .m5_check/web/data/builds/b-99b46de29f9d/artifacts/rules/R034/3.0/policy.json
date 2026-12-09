@@ -1,0 +1,10 @@
+{
+  "rule_id": "R034",
+  "rule_version": "3.0",
+  "general_policy_version": null,
+  "thresholds": {},
+  "capabilities": [
+    "check:paired_conditions"
+  ],
+  "clarifications": []
+}

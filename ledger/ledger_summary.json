@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-06T08:01:36.188553+00:00",
+  "artifacts": ".m4_check\\v1",
+  "manifest_entries": 62,
+  "advanced_rules": 60,
+  "b001_versions": 2,
+  "compiled": 62,
+  "with_trace": 12,
+  "rules_with_public_sample": 12,
+  "rules_fully_correct_on_sample": 11,
+  "rules_without_public_sample": 50,
+  "engine_sha256": "6538d8338e32793466c3d18a371b388d5276e380986cdc5f25526536ff75ce3b",
+  "ledger_sha256": "91fd6bf83bb9688cd14ef831b0cd5519430e57582221a6ca954000abb7c053a4"
+}

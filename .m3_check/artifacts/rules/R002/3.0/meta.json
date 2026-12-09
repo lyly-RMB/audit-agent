@@ -1,0 +1,20 @@
+{
+  "rule_id": "R002",
+  "rule_version": "3.0",
+  "artifact_version": "r002-3.0-v1",
+  "title": "声明检查面覆盖",
+  "rule_text_sha256": "d8982265ca5594eebbad71ba9af3e598e4585d75a9c8d0b75c3377aec9811661",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [
+    {
+      "severity": "warn",
+      "code": "applicability_empty",
+      "detail": "no applicability condition: rule is treated as always applicable"
+    }
+  ],
+  "spec_digest": "4c0b7544b5d78d0601ff9518ff47dd149605e9ae3201192ba73e2442b0de2f8e"
+}

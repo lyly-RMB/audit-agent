@@ -1,0 +1,42 @@
+{
+  "rule_id": "R052",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R052@3.0",
+    "sha256": "28ec83c2ade3b9f12ffbfe6938691102de54d27d1a1dd1333cf2c5f6a509f97a",
+    "quotes": [
+      "证明文件每个型号对应一个规格。",
+      "declared_model 对应规格须等于包装规格，不得借用同文件另一型号的规格。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "doc_structure_v1"
+    },
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "declared_spec",
+      "type": "cross_source_match",
+      "left": "ev.cert.spec_for_declared",
+      "right": "ev.pkg.specification",
+      "normalizer": "nfkc_strip_v1",
+      "reason_code": "specification_mismatch"
+    }
+  ],
+  "capabilities": [
+    "check:cross_source_match",
+    "norm:nfkc_strip_v1"
+  ],
+  "clarifications": []
+}

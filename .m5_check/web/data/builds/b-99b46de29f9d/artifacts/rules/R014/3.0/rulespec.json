@@ -1,0 +1,50 @@
+{
+  "rule_id": "R014",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R014@3.0",
+    "sha256": "7ec380b6471a3a7cf80092b34f44f94c1bb2c6fef86753e03f71436043d9307c",
+    "quotes": [
+      "包装“批次号”须为真实公历日期 YYYYMMDD、一个半角连字符、3 位数字流水号。",
+      "非法日期或字段结构错误判为 reject。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "batch_format",
+      "type": "regex_match",
+      "target": "ev.pkg.batch",
+      "pattern": "^\\d{8}-\\d{3}$",
+      "reason_code": "batch_format_invalid",
+      "decisive": true
+    },
+    {
+      "id": "batch_date",
+      "type": "date_valid",
+      "targets": [
+        "ev.pkg.batch"
+      ],
+      "compact": true,
+      "reason_code": "batch_date_invalid",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:regex_match",
+    "check:date_valid",
+    "date:gregorian_v1"
+  ],
+  "clarifications": []
+}

@@ -1,0 +1,43 @@
+{
+  "rule_id": "R008",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R008@3.0",
+    "sha256": "b92f2e665bb9a9bddd87f64fe6f548cef5077ae0f9451a87f4c3ae316ec3982c",
+    "quotes": [
+      "套装外包装列出的组件型号集合须等于 declared_component_models，重复出现不增加覆盖。",
+      "缺少或多出任何型号判为 reject；列表不完整可见时判为 ambiguous。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "component_set",
+      "type": "set_coverage",
+      "source": "ev.pkg.component_models",
+      "contains": "meta.declared_component_models",
+      "normalizer": "model_v1",
+      "mode": "equal",
+      "reject_wildcards": true,
+      "reason_code": "component_model_set_mismatch",
+      "empty_reason_code": "component_list_missing",
+      "wildcard_reason_code": "component_list_wildcard"
+    }
+  ],
+  "capabilities": [
+    "check:set_coverage",
+    "norm:model_v1"
+  ],
+  "clarifications": []
+}

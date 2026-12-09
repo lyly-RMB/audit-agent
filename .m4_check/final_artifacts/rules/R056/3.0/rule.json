@@ -1,0 +1,18 @@
+{
+  "rule_id": "R056",
+  "version": "3.0",
+  "title": "多件装数量条件触发",
+  "rule_family_id": "F10",
+  "rule_family": "适用条件与规则边界",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "declared_quantity 大于 1 时包装须有“内含物”清单；等于 1 时不适用（label=pass，applicability=not_applicable）。数量缺失或不是正整数时判为 ambiguous。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "tag_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

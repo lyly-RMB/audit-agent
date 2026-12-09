@@ -1,0 +1,18 @@
+{
+  "rule_id": "R059",
+  "version": "3.0",
+  "title": "同级冲突条款处理",
+  "rule_family_id": "F10",
+  "rule_family": "适用条件与规则边界",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "本条要求所有练习盒都在正面展示空心圆；本条另规定蓝色练习盒正面不得出现空心圆。两项为同级要求，未指定例外或优先级。",
+  "material_role_candidates": [
+    "product_photos",
+    "package_photos",
+    "tag_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}

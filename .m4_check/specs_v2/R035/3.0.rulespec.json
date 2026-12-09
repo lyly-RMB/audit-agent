@@ -1,0 +1,71 @@
+{
+  "rule_id": "R035",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R035@3.0",
+    "sha256": "9fe865549a5b9fea1f6371873829aa9f7990e9389de7019dcfb56fee7cc6d692",
+    "quotes": [
+      "language_mode 为中文时须有“保持干燥”；为英文时须有“Keep dry”；为双语时两句都须有。",
+      "英文大小写按原文精确比较。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "dry_zh",
+      "type": "exact_text_present",
+      "texts": [
+        "保持干燥"
+      ],
+      "gate": {
+        "field": "meta.language_mode",
+        "op": "eq",
+        "value": "中文"
+      },
+      "reason_code": "language_text_missing"
+    },
+    {
+      "id": "dry_en",
+      "type": "exact_text_present",
+      "texts": [
+        "Keep dry"
+      ],
+      "case_exact": true,
+      "gate": {
+        "field": "meta.language_mode",
+        "op": "eq",
+        "value": "英文"
+      },
+      "reason_code": "language_text_missing"
+    },
+    {
+      "id": "dry_bilingual",
+      "type": "exact_text_present",
+      "texts": [
+        "保持干燥",
+        "Keep dry"
+      ],
+      "gate": {
+        "field": "meta.language_mode",
+        "op": "eq",
+        "value": "双语"
+      },
+      "reason_code": "language_text_missing"
+    }
+  ],
+  "capabilities": [
+    "check:exact_text_present"
+  ],
+  "clarifications": []
+}

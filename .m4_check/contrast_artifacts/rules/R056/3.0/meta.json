@@ -1,0 +1,14 @@
+{
+  "rule_id": "R056",
+  "rule_version": "3.0",
+  "artifact_version": "r056-3.0-v1",
+  "title": "多件装数量条件触发",
+  "rule_text_sha256": "b0e15766687177cfac024aafc864fd328b88ef3f15543f1818550a1a4ffcb880",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "compiled": true,
+  "compile_engine": "authored-rulespec",
+  "lint_warnings": [],
+  "spec_digest": "faf474835dc936ec5ef56e5e85aa83a97c86a54f698021f03f677750bb549d79"
+}

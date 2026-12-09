@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.1",
+  "command": "build",
+  "counts": {
+    "rules": 1,
+    "built": 1,
+    "compiled": 1,
+    "error": 0,
+    "rebuilt": 1,
+    "reused": 0
+  },
+  "engine": {
+    "path": "engine",
+    "sha256": "b16836c4f1069184d4380fb5b77b3ae2f8ee1c5ae7847fd76f00b381e4d4c9f3"
+  },
+  "specs_dir": "C:\\Users\\Administrator\\Desktop\\o2-audit-agent\\specs",
+  "incremental": {
+    "previous": null,
+    "changed_nodes": [],
+    "affected_rules": [],
+    "rebuilt": [
+      "rule:R035@3.0"
+    ],
+    "reused": []
+  },
+  "statuses": [
+    {
+      "line": 1,
+      "rule_id": "R035",
+      "rule_version": "3.0",
+      "status": "built",
+      "artifact_version": "r035-3.0-v1",
+      "compiled": true,
+      "spec_digest": "7b789d2a8b05fd9c19d11d9f89d58af09086721e891cb29f6e7c9df749f3331f"
+    }
+  ]
+}

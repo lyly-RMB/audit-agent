@@ -1,0 +1,44 @@
+{
+  "rule_id": "R006",
+  "rule_version": "3.0",
+  "spec_version": "rulespec-1.0",
+  "source": {
+    "file": "01_规则包/进阶规则60条.jsonl#R006@3.0",
+    "sha256": "102a7a4234a45a6d5913c64b07ec76eae85ff297c88fe32cd369450f18840ad1",
+    "quotes": [
+      "批次号和序列号只能由实拍图作为本任务证据。",
+      "若材料仅包含标为设计稿或渲染图的文件，判为 reject；文件来源类型未知判为 ambiguous。"
+    ]
+  },
+  "applicability": {
+    "all": [],
+    "unknown_policy": "ambiguous_with_missing_conditions",
+    "short_circuit_false": true
+  },
+  "evidence_needs": [
+    {
+      "need": "ocr_fields_v1"
+    }
+  ],
+  "priority_groups": [],
+  "checks": [
+    {
+      "id": "source_type",
+      "type": "source_type_gate",
+      "roles": [
+        "package_photos",
+        "tag_photos"
+      ],
+      "allowed": [
+        "photo"
+      ],
+      "reason_code": "variable_info_not_photo",
+      "unknown_reason_code": "source_type_unknown",
+      "decisive": true
+    }
+  ],
+  "capabilities": [
+    "check:source_type_gate"
+  ],
+  "clarifications": []
+}

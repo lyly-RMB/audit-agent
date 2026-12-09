@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.3.1",
+  "feedback_id": "fb-m4-selfcheck",
+  "base_artifact_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "items": [
+    {
+      "packet_id": "p-bad",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "该样本应判 reject：外包装与标签距离小于 80mm，不满足要求。",
+      "teacher_source": "selfcheck"
+    },
+    {
+      "packet_id": "p-good",
+      "audit_unit_id": "u6e8bf232b71ff6e70e628944fbad51ab",
+      "teacher_proposal": "规则要求包装最长边不小于 100 毫米，当前阈值应改为 100 毫米。",
+      "teacher_source": "selfcheck"
+    },
+    {
+      "packet_id": "p-label",
+      "audit_unit_id": "uec9d90d134e7bd39a0d3416c9d0628f1",
+      "teacher_proposal": "这条我判 pass，建议直接改成 pass。",
+      "teacher_source": "selfcheck"
+    },
+    {
+      "packet_id": "p-unknown",
+      "audit_unit_id": "u-not-in-repair-set",
+      "teacher_proposal": "阈值应为 100 毫米。",
+      "teacher_source": "selfcheck"
+    }
+  ]
+}

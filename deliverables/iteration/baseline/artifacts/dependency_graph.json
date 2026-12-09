@@ -1,0 +1,2586 @@
+{
+  "nodes": {
+    "module:checks:parts": {
+      "id": "module:checks:parts",
+      "kind": "module",
+      "hash": "b93f930132a6a3c9f24162c087ed4ff71ebed34b594b518015498177942c18c6",
+      "version": null
+    },
+    "module:checks:parts_m3": {
+      "id": "module:checks:parts_m3",
+      "kind": "module",
+      "hash": "e3cebae7f407fa7436a337d313bcc3b092c75a4677e9a696a4c9b946b411ec35",
+      "version": null
+    },
+    "module:perception": {
+      "id": "module:perception",
+      "kind": "module",
+      "hash": "d1dc985e0a6019fd3e98a5b72294cb489146d4a6f203a40ab57b1c91fbc4e833",
+      "version": null
+    },
+    "module:rulespec": {
+      "id": "module:rulespec",
+      "kind": "module",
+      "hash": "286350a9b7cf5b99985557436291f63e6a53a7c565cc7acf7a99d19647ba77c5",
+      "version": null
+    },
+    "module:decider": {
+      "id": "module:decider",
+      "kind": "module",
+      "hash": "082793f7440305c1334fb70660dcbf496799ba6ca0139cd432eed23e032c3c10",
+      "version": null
+    },
+    "module:extractors:ocr_fields_v1": {
+      "id": "module:extractors:ocr_fields_v1",
+      "kind": "module",
+      "hash": "5f85e117d34ad883e6ab52f9d16558333773bbcb53a2ce325418dd415857343c",
+      "version": null
+    },
+    "module:extractors:label_boundary_v1": {
+      "id": "module:extractors:label_boundary_v1",
+      "kind": "module",
+      "hash": "2e9fde57c8971d007a6a8ad3569a2c0b63a69414659fdd6157925cb7bf262979",
+      "version": null
+    },
+    "module:extractors:connection_v1": {
+      "id": "module:extractors:connection_v1",
+      "kind": "module",
+      "hash": "0589e1391191e3190ad5b5e1ace3e09967c166490810f4ed12abc9eb70d76aa1",
+      "version": null
+    },
+    "module:extractors:occlusion_v1": {
+      "id": "module:extractors:occlusion_v1",
+      "kind": "module",
+      "hash": "cd76e2cc58e88d8a324cf98ac9076ff5d65d8e3fd1a3ae1b1cb8d436a651e53f",
+      "version": null
+    },
+    "module:extractors:face_view_v1": {
+      "id": "module:extractors:face_view_v1",
+      "kind": "module",
+      "hash": "262cd6ee4dd3cd4e75738d356df2da75ad0ed3a46697aaacb612973ce1125b9f",
+      "version": null
+    },
+    "module:extractors:printed_page_v1": {
+      "id": "module:extractors:printed_page_v1",
+      "kind": "module",
+      "hash": "f09075b5b73c63a7cdeb777e0da9236600b5a57965c5530f5b259333f62b831f",
+      "version": null
+    },
+    "module:extractors:shape_v1": {
+      "id": "module:extractors:shape_v1",
+      "kind": "module",
+      "hash": "4cb05138497b7d126f2e5f74012094c37a53855a5347b33216899c2d3289a101",
+      "version": null
+    },
+    "module:extractors:geometry_v1": {
+      "id": "module:extractors:geometry_v1",
+      "kind": "module",
+      "hash": "7bff9c3c4e3e9237c4fe9f61c97edcb9348df8536736caebfad1ce03f1b48287",
+      "version": null
+    },
+    "module:extractors:color_v1": {
+      "id": "module:extractors:color_v1",
+      "kind": "module",
+      "hash": "c601bbcab5941ac06e7e159657d455adbbe07739774f86ab80282ff06e5c9a97",
+      "version": null
+    },
+    "module:extractors:matrix_v1": {
+      "id": "module:extractors:matrix_v1",
+      "kind": "module",
+      "hash": "465e771779c825d2f83655945fca58e68fb7b49d67e674d2e5b48971f98649a0",
+      "version": null
+    },
+    "module:extractors:doc_structure_v1": {
+      "id": "module:extractors:doc_structure_v1",
+      "kind": "module",
+      "hash": "f7b9b4547605ce2939a219dfda8cb2aaf35e295e4dee69feeddd9fcb617f286c",
+      "version": null
+    },
+    "check:field_present": {
+      "id": "check:field_present",
+      "kind": "check",
+      "hash": "78643e4a221f9736bbb257ef6138ea638d6ffd261955f356c5623aeb4ca2985b",
+      "version": "checks-0.2.0"
+    },
+    "check:regex_match": {
+      "id": "check:regex_match",
+      "kind": "check",
+      "hash": "f3595189f731fead10e1d03c3d0ac8188a7e9ed9c3c797ea51f56230e6f059be",
+      "version": "checks-0.1.0"
+    },
+    "check:normalized_equal": {
+      "id": "check:normalized_equal",
+      "kind": "check",
+      "hash": "22281d0bf4eec562a56d21aaabb6ff92ba689f5ec8ad9d655220c2998cdc8443",
+      "version": "checks-0.1.0"
+    },
+    "check:set_coverage": {
+      "id": "check:set_coverage",
+      "kind": "check",
+      "hash": "10fda3fae89fcdb2f931e52b335bcb476d52648187fc5c278c1c28085f82e204",
+      "version": "checks-0.1.0"
+    },
+    "check:date_valid": {
+      "id": "check:date_valid",
+      "kind": "check",
+      "hash": "08f139461db7392c48575affe926d9422a95c0bfff0463aad75049898ad851b0",
+      "version": "checks-0.1.0"
+    },
+    "check:date_order": {
+      "id": "check:date_order",
+      "kind": "check",
+      "hash": "1b87b109ac89c7e70c04beb256b2183f5a51d0361dec60b563f5a0901403296e",
+      "version": "checks-0.1.0"
+    },
+    "check:date_interval_contains": {
+      "id": "check:date_interval_contains",
+      "kind": "check",
+      "hash": "106733b613dec64e795aca804866ba4e10c4a947b16aec6ba6a7ba55a40ff9bc",
+      "version": "checks-0.1.0"
+    },
+    "check:date_plus_days": {
+      "id": "check:date_plus_days",
+      "kind": "check",
+      "hash": "5de3a7658079e92c8efa0429b56a453f710072c34057cfb77f3821828174e352",
+      "version": "checks-0.2.0"
+    },
+    "check:cross_source_match": {
+      "id": "check:cross_source_match",
+      "kind": "check",
+      "hash": "561468255fe1133420595ba64a69dc8bd0ac09da9d66c2661a5e4120cddf9a6f",
+      "version": "checks-0.1.0"
+    },
+    "check:same_label_fields": {
+      "id": "check:same_label_fields",
+      "kind": "check",
+      "hash": "7d7bd2ffe85f65bed2e0bf3d8a1cc3f02c4f9cf70bac1b075443213e95869f66",
+      "version": "checks-0.1.0"
+    },
+    "check:carrier_by_edge": {
+      "id": "check:carrier_by_edge",
+      "kind": "check",
+      "hash": "1361972f2653f2c82e61827c0507a75ef26dd56510f939434e61caa1b83c98b4",
+      "version": "checks-0.1.0"
+    },
+    "check:face_coverage": {
+      "id": "check:face_coverage",
+      "kind": "check",
+      "hash": "28f96af68c366aeba3cbf02c29bde4ce58b4733be014b1bb81399001f09b2926",
+      "version": "checks-0.3.0"
+    },
+    "check:page_completeness": {
+      "id": "check:page_completeness",
+      "kind": "check",
+      "hash": "325c98f1a9645e06da83194b960c33dc47527a93e0c01176b7c911cb53849954",
+      "version": "checks-0.3.0"
+    },
+    "check:connection_evidence": {
+      "id": "check:connection_evidence",
+      "kind": "check",
+      "hash": "c1ba44449c3e8612f7700560209122583879430697debbb5340f8895a9a2499d",
+      "version": "checks-0.2.0"
+    },
+    "check:occlusion_recheck": {
+      "id": "check:occlusion_recheck",
+      "kind": "check",
+      "hash": "c1fc7a76e38cc238a12d31d667abbe2c16b6a9630978ed03553ec5939177a33c",
+      "version": "checks-0.3.0"
+    },
+    "check:source_type_gate": {
+      "id": "check:source_type_gate",
+      "kind": "check",
+      "hash": "3aa07e5ee8d5bf601dc2d241e0e10c1adddeb92805fb7efe675a02d339386c97",
+      "version": "checks-0.2.0"
+    },
+    "check:position_check": {
+      "id": "check:position_check",
+      "kind": "check",
+      "hash": "a26950e3189f9ce8ff2d8b8decf96cbefadc106ca5693476dc05be6f9c7a3e8b",
+      "version": "checks-0.3.0"
+    },
+    "check:cut_line_cross": {
+      "id": "check:cut_line_cross",
+      "kind": "check",
+      "hash": "3d95010c6ed29241e385871858045d423c10c6774c4ad324362d8471609f2fa1",
+      "version": "checks-0.3.0"
+    },
+    "check:shape_check": {
+      "id": "check:shape_check",
+      "kind": "check",
+      "hash": "81736bd2c6b161cbabfd8ae6337901bc093621dd65cfb9f5fbaea7fe5d7cb728",
+      "version": "checks-0.3.0"
+    },
+    "check:color_dot_match": {
+      "id": "check:color_dot_match",
+      "kind": "check",
+      "hash": "ad5a7abd3e81c8f6ab9e63b3fe8a0ca30c35c18f5bf2555593a5b19b3dc590b8",
+      "version": "checks-0.3.0"
+    },
+    "check:ratio_check": {
+      "id": "check:ratio_check",
+      "kind": "check",
+      "hash": "bec3cf08b8a91080b5b91f83655b899bcf8c28a81f25ab53d57243cf17d74bb9",
+      "version": "checks-0.3.0"
+    },
+    "check:exact_text_present": {
+      "id": "check:exact_text_present",
+      "kind": "check",
+      "hash": "6a5abcdb89ba11f19cbe900855b71e774f446632b9e74392e00fb2dc842639f6",
+      "version": "checks-0.2.0"
+    },
+    "check:text_conflict": {
+      "id": "check:text_conflict",
+      "kind": "check",
+      "hash": "e6b971afb3a77f8f1b08763abebc39be2316861228ae745bc90b8a3fe558d801",
+      "version": "checks-0.2.0"
+    },
+    "check:ordered_steps": {
+      "id": "check:ordered_steps",
+      "kind": "check",
+      "hash": "d0a4747b110a5d8dbbfa8cdde2a2e9b2a49a200e3706cd65eb20f111400f4b4b",
+      "version": "checks-0.2.0"
+    },
+    "check:paired_conditions": {
+      "id": "check:paired_conditions",
+      "kind": "check",
+      "hash": "4df81ca3a23a3ba5e1aca15d26e6acbda1befbef49949e7c871a021ed5837098",
+      "version": "checks-0.2.0"
+    },
+    "check:unit_convert_compare": {
+      "id": "check:unit_convert_compare",
+      "kind": "check",
+      "hash": "cf2fed2237ec59152833cf9713ad959b249198768398ac9f18ab715aefd893f5",
+      "version": "checks-0.2.0"
+    },
+    "check:percent_sum": {
+      "id": "check:percent_sum",
+      "kind": "check",
+      "hash": "de737ba339e293887b21eabe81f98a64eae38c072525dc0cd531ca45ef629225",
+      "version": "checks-0.2.0"
+    },
+    "check:range_contains": {
+      "id": "check:range_contains",
+      "kind": "check",
+      "hash": "61d8cafb4dabfb2276dc3755b0a891b028ef33ee1e75474ba989a29c8e62cc5d",
+      "version": "checks-0.3.0"
+    },
+    "check:void_status_gate": {
+      "id": "check:void_status_gate",
+      "kind": "check",
+      "hash": "9c237a779300d794b0f7300b6a5a648d468ad25c23e18b41d2ae9dc0c0f6a621",
+      "version": "checks-0.2.0"
+    },
+    "check:uniqueness_check": {
+      "id": "check:uniqueness_check",
+      "kind": "check",
+      "hash": "85e0238b1673c98cd2f890cc4c56ee297342a34efd4d122bbc70cf79b2362232",
+      "version": "checks-0.3.0"
+    },
+    "check:mapping_table_match": {
+      "id": "check:mapping_table_match",
+      "kind": "check",
+      "hash": "84b268c388a1f6f9f05db7e722ceef39937daafb11b68429ba232acb7d3185e5",
+      "version": "checks-0.3.0"
+    },
+    "check:conditional_trigger": {
+      "id": "check:conditional_trigger",
+      "kind": "check",
+      "hash": "e85b8ef813d4f98bf899c103b1edf3c5aa8b245b46b7ac27fef76591575edd10",
+      "version": "checks-0.2.0"
+    },
+    "check:either_or_plan": {
+      "id": "check:either_or_plan",
+      "kind": "check",
+      "hash": "fc5298907d004f30580d29581b5ce307447f3944af5fb650c7d0ffad9cb41f52",
+      "version": "checks-0.2.0"
+    },
+    "check:conflict_priority": {
+      "id": "check:conflict_priority",
+      "kind": "check",
+      "hash": "0553795a385891cb97c7ffc4678888f5935d180b1d669be815430c03b9c8b76c",
+      "version": "checks-0.1.0"
+    },
+    "check:clarification_gap": {
+      "id": "check:clarification_gap",
+      "kind": "check",
+      "hash": "412abaa8e316e5a0f25ae7f0ebc3cde0fb06673a1c2a9658c7ae8a019c3a7f38",
+      "version": "checks-0.2.0"
+    },
+    "extract:ocr_fields_v1": {
+      "id": "extract:ocr_fields_v1",
+      "kind": "extract",
+      "hash": "762605d2573befa29bed2ae37bbe2829904ee13a9cd6e7ca3388d4acc8e242a3",
+      "version": "extract-0.3.0"
+    },
+    "extract:label_boundary_v1": {
+      "id": "extract:label_boundary_v1",
+      "kind": "extract",
+      "hash": "935d951a46d0e1c8af94bb2c4309a6bd7abf563a4d9c6ef1d060130ae37b9134",
+      "version": "extract-0.3.0"
+    },
+    "extract:connection_v1": {
+      "id": "extract:connection_v1",
+      "kind": "extract",
+      "hash": "67d745f57494be61e186cfea8ddefc3060bed7b8b5487dad09f7a1621ddf3d7b",
+      "version": "extract-0.2.0"
+    },
+    "extract:occlusion_v1": {
+      "id": "extract:occlusion_v1",
+      "kind": "extract",
+      "hash": "2abe6f2ff027327d321be7cd25fbd767ee3c78d2b4865c5350a5d9284ac02118",
+      "version": "extract-0.3.0"
+    },
+    "extract:face_view_v1": {
+      "id": "extract:face_view_v1",
+      "kind": "extract",
+      "hash": "49305376c96ec1c40766c7afedc6f551de35634b5d0b6b62cee550f9db97ecf9",
+      "version": "extract-0.3.0"
+    },
+    "extract:printed_page_v1": {
+      "id": "extract:printed_page_v1",
+      "kind": "extract",
+      "hash": "d6ce9a0964e4922e3b8745e8784b3e9a85c5f326a4b2a2641f78ddf62c20c731",
+      "version": "extract-0.3.0"
+    },
+    "extract:shape_v1": {
+      "id": "extract:shape_v1",
+      "kind": "extract",
+      "hash": "c958d1bfe272bb526ae3ebb646587a488b9b29083e308ab667e238fa24559573",
+      "version": "extract-0.3.0"
+    },
+    "extract:geometry_v1": {
+      "id": "extract:geometry_v1",
+      "kind": "extract",
+      "hash": "cf09e7c7bb874e8aa555cead93593dbd3c6884c13d0256ee2a298e59bbef2787",
+      "version": "extract-0.3.0"
+    },
+    "extract:color_v1": {
+      "id": "extract:color_v1",
+      "kind": "extract",
+      "hash": "610b3c5887d1c587d00bee20d9d5959ce4606fafed3f5c65197b99a31c0d9a39",
+      "version": "extract-0.3.0"
+    },
+    "extract:matrix_v1": {
+      "id": "extract:matrix_v1",
+      "kind": "extract",
+      "hash": "575741b46becf8172d5729da9acb8ff5f901f3d003bd1475222f256cd9dcd185",
+      "version": "extract-0.3.0"
+    },
+    "extract:doc_structure_v1": {
+      "id": "extract:doc_structure_v1",
+      "kind": "extract",
+      "hash": "660d9a8d4212c15082fee42a3fc40ad2aa9eaf6dc93512a7e447d45c48c5e5ad",
+      "version": "extract-0.3.0"
+    },
+    "norm:nfkc_strip_v1": {
+      "id": "norm:nfkc_strip_v1",
+      "kind": "norm",
+      "hash": "387720d70181f0ad8c928dc7f4906e62cb97db2e8ff44a1a174c123df21f1404",
+      "version": "norm-0.1.0"
+    },
+    "norm:model_v1": {
+      "id": "norm:model_v1",
+      "kind": "norm",
+      "hash": "ceb93959d68cb3028ef98da287a2d4aa2359bcea3eb069189c79f083eab1347a",
+      "version": "norm-0.1.0"
+    },
+    "norm:exact_v1": {
+      "id": "norm:exact_v1",
+      "kind": "norm",
+      "hash": "be62e92dcbf59a7f598ee67da7480dff69e69c3ed5c7285f253f1904ec595e1c",
+      "version": "norm-0.1.0"
+    },
+    "norm:number_v1": {
+      "id": "norm:number_v1",
+      "kind": "norm",
+      "hash": "21d86ac1504f697279618f5223defee46dde32b7048902e87a93f702f6439437",
+      "version": "norm-0.1.0"
+    },
+    "norm:date_v1": {
+      "id": "norm:date_v1",
+      "kind": "norm",
+      "hash": "42e632935a42ac214d51622ff5814fcf6c10026f1fd6402061c9d17d48edb4cf",
+      "version": "norm-0.1.0"
+    },
+    "date:gregorian_v1": {
+      "id": "date:gregorian_v1",
+      "kind": "date",
+      "hash": "62f93eb3bf7d03df45485bde655b1f2e18462386bab1bb91043bbdbcd404e765",
+      "version": "date-0.1.0"
+    },
+    "rule:B001@3.0": {
+      "id": "rule:B001@3.0",
+      "kind": "rule",
+      "hash": "f5a3bcb9ed0f374c9ce87a1ed98885452cba6ad8ed3d126223af5de5064a32e3",
+      "version": "3.0"
+    },
+    "rule:B001@3.1": {
+      "id": "rule:B001@3.1",
+      "kind": "rule",
+      "hash": "169c6114fd25178e01cf1eaada2747d06c3c34e285e32de77c65f3462320f466",
+      "version": "3.1"
+    },
+    "rule:R001@3.0": {
+      "id": "rule:R001@3.0",
+      "kind": "rule",
+      "hash": "7c50258052a5dfb1dfb5a2c108669a205f7d17eee9536eb62137edd0373d0199",
+      "version": "3.0"
+    },
+    "rule:R002@3.0": {
+      "id": "rule:R002@3.0",
+      "kind": "rule",
+      "hash": "4c0b7544b5d78d0601ff9518ff47dd149605e9ae3201192ba73e2442b0de2f8e",
+      "version": "3.0"
+    },
+    "rule:R003@3.0": {
+      "id": "rule:R003@3.0",
+      "kind": "rule",
+      "hash": "54c06baf87332b89ec195488922c2cb76b92e858bc79161b6169afb8667383ad",
+      "version": "3.0"
+    },
+    "rule:R004@3.0": {
+      "id": "rule:R004@3.0",
+      "kind": "rule",
+      "hash": "3fa68f21e7ee239e56b0c8dfa3858630ff113a9f345696f9a8e7ab500f4323c0",
+      "version": "3.0"
+    },
+    "rule:R005@3.0": {
+      "id": "rule:R005@3.0",
+      "kind": "rule",
+      "hash": "e076de7aaff6d4e9617bffb4febcaf4a92a44703b63463d2b513848a3f9d3c01",
+      "version": "3.0"
+    },
+    "rule:R006@3.0": {
+      "id": "rule:R006@3.0",
+      "kind": "rule",
+      "hash": "73d8d3789ddfae7e4c3064f3f0f89be0aab650706126ad474357293e5c92ea72",
+      "version": "3.0"
+    },
+    "rule:R007@3.0": {
+      "id": "rule:R007@3.0",
+      "kind": "rule",
+      "hash": "0244b1d0f4e5a8c192c52969298c95a5fab4636080242d42b648da28fa1068c0",
+      "version": "3.0"
+    },
+    "rule:R008@3.0": {
+      "id": "rule:R008@3.0",
+      "kind": "rule",
+      "hash": "71a98b0d01735094165586f018f90b8e7adbd2d2ba4471bd06849e2366053744",
+      "version": "3.0"
+    },
+    "rule:R009@3.0": {
+      "id": "rule:R009@3.0",
+      "kind": "rule",
+      "hash": "b950dbbce0bbcf23c4f09f874a206e11ec07b96866c4bc6a2e93a78f79e41641",
+      "version": "3.0"
+    },
+    "rule:R010@3.0": {
+      "id": "rule:R010@3.0",
+      "kind": "rule",
+      "hash": "2385604867d24e17c77db10b7f642ac19b11f59fefe1a914d13f47043a8ed303",
+      "version": "3.0"
+    },
+    "rule:R011@3.0": {
+      "id": "rule:R011@3.0",
+      "kind": "rule",
+      "hash": "b2bff03d8186839232166a932a2b9c8126cc8ceff5f378b652ace32beca3d8f9",
+      "version": "3.0"
+    },
+    "rule:R012@3.0": {
+      "id": "rule:R012@3.0",
+      "kind": "rule",
+      "hash": "ae449440f802178b898275cad962fdf1a81f6f2a443f0c373e16e07dbc378518",
+      "version": "3.0"
+    },
+    "rule:R013@3.0": {
+      "id": "rule:R013@3.0",
+      "kind": "rule",
+      "hash": "93d25b5e8e9a45b4ea36104cde14085e488e12eb1f4182afdf6bd3c2fce43f96",
+      "version": "3.0"
+    },
+    "rule:R014@3.0": {
+      "id": "rule:R014@3.0",
+      "kind": "rule",
+      "hash": "78b052663ab992d69d210dbdea96a3c6db4a5fa02ec02b98a439b6a3e4412d13",
+      "version": "3.0"
+    },
+    "rule:R015@3.0": {
+      "id": "rule:R015@3.0",
+      "kind": "rule",
+      "hash": "24f1a2ba71e4468c808710360563ccce502357280baaf72e484cf69eb164a589",
+      "version": "3.0"
+    },
+    "rule:R016@3.0": {
+      "id": "rule:R016@3.0",
+      "kind": "rule",
+      "hash": "7e349d49d36ea592fdb216488b7847b45ea1771889dd3fbaa6af74944c4b34c7",
+      "version": "3.0"
+    },
+    "rule:R017@3.0": {
+      "id": "rule:R017@3.0",
+      "kind": "rule",
+      "hash": "ca42497662fb2b51ca30aa26cd550fb199a6b7f70b12c4e75b52cb99f2a74c06",
+      "version": "3.0"
+    },
+    "rule:R018@3.0": {
+      "id": "rule:R018@3.0",
+      "kind": "rule",
+      "hash": "22ddca2d1087c34774a4924cd308b3d635999c661cf6ba0b99a6d7f61685099b",
+      "version": "3.0"
+    },
+    "rule:R019@3.0": {
+      "id": "rule:R019@3.0",
+      "kind": "rule",
+      "hash": "040a9117f8c3cf4ab237aac22cf373210103f2d48588bddfaba2b7df89672046",
+      "version": "3.0"
+    },
+    "rule:R020@3.0": {
+      "id": "rule:R020@3.0",
+      "kind": "rule",
+      "hash": "8d608cde112ee66afaf2817b1215de504fcbb966e53742828035aceb8da8c25a",
+      "version": "3.0"
+    },
+    "rule:R021@3.0": {
+      "id": "rule:R021@3.0",
+      "kind": "rule",
+      "hash": "0ae9eba9c53afb88286d30bef1e56a28a33484e644019c29b991db06428ba54e",
+      "version": "3.0"
+    },
+    "rule:R022@3.0": {
+      "id": "rule:R022@3.0",
+      "kind": "rule",
+      "hash": "9e03d950a5c4065148ad9f8b5e4938748ac163ba885ce3c1540fd5f51a186b80",
+      "version": "3.0"
+    },
+    "rule:R023@3.0": {
+      "id": "rule:R023@3.0",
+      "kind": "rule",
+      "hash": "48e1121f117b48cd0d4b7c1a7c6b2bff4bd15fb3ae129a406688b7cabd94e1f4",
+      "version": "3.0"
+    },
+    "rule:R024@3.0": {
+      "id": "rule:R024@3.0",
+      "kind": "rule",
+      "hash": "bde6b40dc71f0d27b8e9d902368f2cfdab372583debe4cd66220bb7316bf2182",
+      "version": "3.0"
+    },
+    "rule:R025@3.0": {
+      "id": "rule:R025@3.0",
+      "kind": "rule",
+      "hash": "09979c89d2daa3257a63087669baff339f61f1e7fea1a5f400873ed7b079caed",
+      "version": "3.0"
+    },
+    "rule:R026@3.0": {
+      "id": "rule:R026@3.0",
+      "kind": "rule",
+      "hash": "66b9f849b192c207604a16bc31f0534be7f2d287c3c7e4f4ab3a80546846457c",
+      "version": "3.0"
+    },
+    "rule:R027@3.0": {
+      "id": "rule:R027@3.0",
+      "kind": "rule",
+      "hash": "61b1bf424e153bb4e067bfdb261f87d28d1754029684c0a55c08811b1819615a",
+      "version": "3.0"
+    },
+    "rule:R028@3.0": {
+      "id": "rule:R028@3.0",
+      "kind": "rule",
+      "hash": "de48e6dcd6e22eade9398ee8f2df902c4caef4af15422932e4b3f8ba6317b2b5",
+      "version": "3.0"
+    },
+    "rule:R029@3.0": {
+      "id": "rule:R029@3.0",
+      "kind": "rule",
+      "hash": "bc1348e8d135b24c333e687ef50e6aeef5b144ca48b3acc562e1289d7745a890",
+      "version": "3.0"
+    },
+    "rule:R030@3.0": {
+      "id": "rule:R030@3.0",
+      "kind": "rule",
+      "hash": "a3311d3cc7e0ad39fa96641687cedeb6ecaf74e06d44c14eded8fab2dd5ea27e",
+      "version": "3.0"
+    },
+    "rule:R031@3.0": {
+      "id": "rule:R031@3.0",
+      "kind": "rule",
+      "hash": "a6c8e37c60e50cb64e066b17bf2067ef1de7d32bb5d56bc43b0260b907ff37f9",
+      "version": "3.0"
+    },
+    "rule:R032@3.0": {
+      "id": "rule:R032@3.0",
+      "kind": "rule",
+      "hash": "ba7006b0d40bf7621f6d22e1f38b0cb1179e2470b9f7827aeb6fdb86cb9ea4e8",
+      "version": "3.0"
+    },
+    "rule:R033@3.0": {
+      "id": "rule:R033@3.0",
+      "kind": "rule",
+      "hash": "26f45701b73599fb17bf6973326952c8a0b9af0f3ce90a4428a8df184885edc6",
+      "version": "3.0"
+    },
+    "rule:R034@3.0": {
+      "id": "rule:R034@3.0",
+      "kind": "rule",
+      "hash": "796e02c6330d2c0da573cdd4119ab29cc1c15554a8b81ae941eca2e9a2329c74",
+      "version": "3.0"
+    },
+    "rule:R035@3.0": {
+      "id": "rule:R035@3.0",
+      "kind": "rule",
+      "hash": "7b789d2a8b05fd9c19d11d9f89d58af09086721e891cb29f6e7c9df749f3331f",
+      "version": "3.0"
+    },
+    "rule:R036@3.0": {
+      "id": "rule:R036@3.0",
+      "kind": "rule",
+      "hash": "f074c069d4e574dc81da637f1e16dc3ced90bcb88a069067a97ac2a2232eb763",
+      "version": "3.0"
+    },
+    "rule:R037@3.0": {
+      "id": "rule:R037@3.0",
+      "kind": "rule",
+      "hash": "365b169e44f468f28c9ee14f90fa0909561baa69af612cf5c4b624b9dfc136d2",
+      "version": "3.0"
+    },
+    "rule:R038@3.0": {
+      "id": "rule:R038@3.0",
+      "kind": "rule",
+      "hash": "e83438c945acd26e5216aee1ff51463f5e7cdd3ee9918440918252a4f3e42af6",
+      "version": "3.0"
+    },
+    "rule:R039@3.0": {
+      "id": "rule:R039@3.0",
+      "kind": "rule",
+      "hash": "8323d36bd0009dcc8731325829b3cf45d1ec80184f773aa23f7989950d945582",
+      "version": "3.0"
+    },
+    "rule:R040@3.0": {
+      "id": "rule:R040@3.0",
+      "kind": "rule",
+      "hash": "86169a25201c85e6cff1ba1b488357fd3d82aad513a8036163a2433588b4120d",
+      "version": "3.0"
+    },
+    "rule:R041@3.0": {
+      "id": "rule:R041@3.0",
+      "kind": "rule",
+      "hash": "f8aabf9f31e706464aa9c5335df6a88d705daa4610cd0fe565cb1ac401b7afa8",
+      "version": "3.0"
+    },
+    "rule:R042@3.0": {
+      "id": "rule:R042@3.0",
+      "kind": "rule",
+      "hash": "da2939ceaab5003faa923553679484dd377fe1928f48b9a99af320eb7dc2d938",
+      "version": "3.0"
+    },
+    "rule:R043@3.0": {
+      "id": "rule:R043@3.0",
+      "kind": "rule",
+      "hash": "f86192c0ac288321f2eb10087cb620f404f5d8534dd910221fda3ab7b98e9332",
+      "version": "3.0"
+    },
+    "rule:R044@3.0": {
+      "id": "rule:R044@3.0",
+      "kind": "rule",
+      "hash": "650dcee6e13056b02975f9c27e9a55f9f3336f4cf71677f42f2388a073e79b58",
+      "version": "3.0"
+    },
+    "rule:R045@3.0": {
+      "id": "rule:R045@3.0",
+      "kind": "rule",
+      "hash": "c6a0e9ddfe8d0b072a2e0e27ef8bcc7f3c910bf05cacc8521476abba7fbcfcaa",
+      "version": "3.0"
+    },
+    "rule:R046@3.0": {
+      "id": "rule:R046@3.0",
+      "kind": "rule",
+      "hash": "b76a3b2c22542fb2c650c3b018fe267c2da391bd77d8ea0f6eb0e7f8c8624207",
+      "version": "3.0"
+    },
+    "rule:R047@3.0": {
+      "id": "rule:R047@3.0",
+      "kind": "rule",
+      "hash": "322b5c9b1f8e5ddda28606e37fb58f924fa28ed98b9219f297a9c5712901c8b6",
+      "version": "3.0"
+    },
+    "rule:R048@3.0": {
+      "id": "rule:R048@3.0",
+      "kind": "rule",
+      "hash": "6950e16e5e91f57c0d80482594c7aca77c513e006d07fbc430e531bc4864e792",
+      "version": "3.0"
+    },
+    "rule:R049@3.0": {
+      "id": "rule:R049@3.0",
+      "kind": "rule",
+      "hash": "12e117c82e861d30f1a2f231c3f5dd3195d78738c6c3107cf95b3e8a0d9fef75",
+      "version": "3.0"
+    },
+    "rule:R050@3.0": {
+      "id": "rule:R050@3.0",
+      "kind": "rule",
+      "hash": "59db2a923a2b11b8dbdd07744ea057a5a41fd481073ff3a5bc7e648764959d48",
+      "version": "3.0"
+    },
+    "rule:R051@3.0": {
+      "id": "rule:R051@3.0",
+      "kind": "rule",
+      "hash": "bb6dc2c6f46599ce589232eec6c945ca2b2f0cf878722b1331bcf46a2953eede",
+      "version": "3.0"
+    },
+    "rule:R052@3.0": {
+      "id": "rule:R052@3.0",
+      "kind": "rule",
+      "hash": "36b1d9d2b5c168f8dc3699f63de24a421825fd930ac284ecf5c7e4821d1f5ee3",
+      "version": "3.0"
+    },
+    "rule:R053@3.0": {
+      "id": "rule:R053@3.0",
+      "kind": "rule",
+      "hash": "f600be15080fe763f849f62e3b08055ee6fee45601daafdd6a1f2ce5025b6cc3",
+      "version": "3.0"
+    },
+    "rule:R054@3.0": {
+      "id": "rule:R054@3.0",
+      "kind": "rule",
+      "hash": "b4d8dfc87cd63185ca139622156f5c297e2a69b95b3c4bca37e6a55e0a12e5b1",
+      "version": "3.0"
+    },
+    "rule:R055@3.0": {
+      "id": "rule:R055@3.0",
+      "kind": "rule",
+      "hash": "7c04f750f6f93f754a837ba864e8db239200896a4e61a98a1df4fee7c65eccb5",
+      "version": "3.0"
+    },
+    "rule:R056@3.0": {
+      "id": "rule:R056@3.0",
+      "kind": "rule",
+      "hash": "17e7f9ad6f7d5606da080203f7a5c515ba2972876d5729446d86edf4063152a5",
+      "version": "3.0"
+    },
+    "rule:R057@3.0": {
+      "id": "rule:R057@3.0",
+      "kind": "rule",
+      "hash": "6c457f20cbe6b10f05f259ffb49911c91d0c2cfe7b586d4a208f67b75b8855ba",
+      "version": "3.0"
+    },
+    "rule:R058@3.0": {
+      "id": "rule:R058@3.0",
+      "kind": "rule",
+      "hash": "a448fab7becfa1f170c96dac5d6e63f96773b3eae8e9a89f9b82fd37265ed8f3",
+      "version": "3.0"
+    },
+    "rule:R059@3.0": {
+      "id": "rule:R059@3.0",
+      "kind": "rule",
+      "hash": "e37d8b7112e103937ebe56f9bcf6be8a684f37d42e7d85777fbc7ed2ca946b54",
+      "version": "3.0"
+    },
+    "rule:R060@3.0": {
+      "id": "rule:R060@3.0",
+      "kind": "rule",
+      "hash": "1b79522a3f234b48878c1d7d76e9252a64c4e214d087e8a7bf00572f3f28823b",
+      "version": "3.0"
+    }
+  },
+  "edges": [
+    [
+      "check:field_present",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:regex_match",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:normalized_equal",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:set_coverage",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:date_valid",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:date_order",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:date_interval_contains",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:date_plus_days",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:cross_source_match",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:same_label_fields",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:carrier_by_edge",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:face_coverage",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:page_completeness",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:connection_evidence",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:occlusion_recheck",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:source_type_gate",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:position_check",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:cut_line_cross",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:shape_check",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:color_dot_match",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:ratio_check",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:exact_text_present",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:text_conflict",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:ordered_steps",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:paired_conditions",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:unit_convert_compare",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:percent_sum",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:range_contains",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:void_status_gate",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:uniqueness_check",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:mapping_table_match",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:conditional_trigger",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:either_or_plan",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "check:conflict_priority",
+      "module:checks:parts",
+      "implemented_by"
+    ],
+    [
+      "check:clarification_gap",
+      "module:checks:parts_m3",
+      "implemented_by"
+    ],
+    [
+      "extract:ocr_fields_v1",
+      "module:extractors:ocr_fields_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:ocr_fields_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:label_boundary_v1",
+      "module:extractors:label_boundary_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:label_boundary_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:connection_v1",
+      "module:extractors:connection_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:connection_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:occlusion_v1",
+      "module:extractors:occlusion_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:occlusion_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:face_view_v1",
+      "module:extractors:face_view_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:face_view_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:printed_page_v1",
+      "module:extractors:printed_page_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:printed_page_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:shape_v1",
+      "module:extractors:shape_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:shape_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:geometry_v1",
+      "module:extractors:geometry_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:geometry_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:color_v1",
+      "module:extractors:color_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:color_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:matrix_v1",
+      "module:extractors:matrix_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:matrix_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "extract:doc_structure_v1",
+      "module:extractors:doc_structure_v1",
+      "implemented_by"
+    ],
+    [
+      "extract:doc_structure_v1",
+      "module:perception",
+      "reads"
+    ],
+    [
+      "norm:nfkc_strip_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "norm:model_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "norm:exact_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "norm:number_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "norm:date_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "date:gregorian_v1",
+      "module:decider",
+      "implemented_by"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:same_label_fields",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:carrier_by_edge",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:set_coverage",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_valid",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_order",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_interval_contains",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:void_status_gate",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:conflict_priority",
+      "uses"
+    ],
+    [
+      "rule:B001@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "norm:nfkc_strip_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:same_label_fields",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:carrier_by_edge",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:set_coverage",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_valid",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_order",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:date_interval_contains",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:void_status_gate",
+      "requires"
+    ],
+    [
+      "rule:B001@3.0",
+      "check:conflict_priority",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:same_label_fields",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:carrier_by_edge",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:set_coverage",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_valid",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_order",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_interval_contains",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:void_status_gate",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:conflict_priority",
+      "uses"
+    ],
+    [
+      "rule:B001@3.1",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.1",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.1",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.1",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:B001@3.1",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "norm:nfkc_strip_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:same_label_fields",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:carrier_by_edge",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:set_coverage",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_valid",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_order",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:date_interval_contains",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:void_status_gate",
+      "requires"
+    ],
+    [
+      "rule:B001@3.1",
+      "check:conflict_priority",
+      "requires"
+    ],
+    [
+      "rule:R001@3.0",
+      "check:face_coverage",
+      "uses"
+    ],
+    [
+      "rule:R001@3.0",
+      "extract:geometry_v1",
+      "needs"
+    ],
+    [
+      "rule:R001@3.0",
+      "check:face_coverage",
+      "requires"
+    ],
+    [
+      "rule:R002@3.0",
+      "check:face_coverage",
+      "uses"
+    ],
+    [
+      "rule:R002@3.0",
+      "extract:face_view_v1",
+      "needs"
+    ],
+    [
+      "rule:R002@3.0",
+      "check:face_coverage",
+      "requires"
+    ],
+    [
+      "rule:R003@3.0",
+      "check:page_completeness",
+      "uses"
+    ],
+    [
+      "rule:R003@3.0",
+      "extract:printed_page_v1",
+      "needs"
+    ],
+    [
+      "rule:R003@3.0",
+      "check:page_completeness",
+      "requires"
+    ],
+    [
+      "rule:R004@3.0",
+      "check:connection_evidence",
+      "uses"
+    ],
+    [
+      "rule:R004@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:R004@3.0",
+      "check:connection_evidence",
+      "requires"
+    ],
+    [
+      "rule:R005@3.0",
+      "check:occlusion_recheck",
+      "uses"
+    ],
+    [
+      "rule:R005@3.0",
+      "extract:occlusion_v1",
+      "needs"
+    ],
+    [
+      "rule:R005@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R005@3.0",
+      "check:occlusion_recheck",
+      "requires"
+    ],
+    [
+      "rule:R006@3.0",
+      "check:source_type_gate",
+      "uses"
+    ],
+    [
+      "rule:R006@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R006@3.0",
+      "check:source_type_gate",
+      "requires"
+    ],
+    [
+      "rule:R007@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:R007@3.0",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:R007@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R007@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R007@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:R007@3.0",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:R007@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R008@3.0",
+      "check:set_coverage",
+      "uses"
+    ],
+    [
+      "rule:R008@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R008@3.0",
+      "check:set_coverage",
+      "requires"
+    ],
+    [
+      "rule:R008@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R009@3.0",
+      "check:uniqueness_check",
+      "uses"
+    ],
+    [
+      "rule:R009@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R009@3.0",
+      "check:uniqueness_check",
+      "requires"
+    ],
+    [
+      "rule:R010@3.0",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:R010@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R010@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R010@3.0",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:R010@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R011@3.0",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:R011@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R011@3.0",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:R011@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R012@3.0",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:R012@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R012@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R012@3.0",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:R012@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R013@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:R013@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R013@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R013@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:R014@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:R014@3.0",
+      "check:date_valid",
+      "uses"
+    ],
+    [
+      "rule:R014@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R014@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:R014@3.0",
+      "check:date_valid",
+      "requires"
+    ],
+    [
+      "rule:R014@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:R015@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:R015@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R015@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:R016@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:R016@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R016@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:date_valid",
+      "uses"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:date_order",
+      "uses"
+    ],
+    [
+      "rule:R017@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:date_valid",
+      "requires"
+    ],
+    [
+      "rule:R017@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:R017@3.0",
+      "check:date_order",
+      "requires"
+    ],
+    [
+      "rule:R018@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:R018@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R018@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:R019@3.0",
+      "check:position_check",
+      "uses"
+    ],
+    [
+      "rule:R019@3.0",
+      "extract:face_view_v1",
+      "needs"
+    ],
+    [
+      "rule:R019@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R019@3.0",
+      "check:position_check",
+      "requires"
+    ],
+    [
+      "rule:R020@3.0",
+      "check:conditional_trigger",
+      "uses"
+    ],
+    [
+      "rule:R020@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:R020@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R020@3.0",
+      "check:conditional_trigger",
+      "requires"
+    ],
+    [
+      "rule:R021@3.0",
+      "check:same_label_fields",
+      "uses"
+    ],
+    [
+      "rule:R021@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R021@3.0",
+      "check:same_label_fields",
+      "requires"
+    ],
+    [
+      "rule:R022@3.0",
+      "check:carrier_by_edge",
+      "uses"
+    ],
+    [
+      "rule:R022@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:R022@3.0",
+      "check:carrier_by_edge",
+      "requires"
+    ],
+    [
+      "rule:R023@3.0",
+      "check:cut_line_cross",
+      "uses"
+    ],
+    [
+      "rule:R023@3.0",
+      "extract:geometry_v1",
+      "needs"
+    ],
+    [
+      "rule:R023@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R023@3.0",
+      "check:cut_line_cross",
+      "requires"
+    ],
+    [
+      "rule:R024@3.0",
+      "check:position_check",
+      "uses"
+    ],
+    [
+      "rule:R024@3.0",
+      "extract:geometry_v1",
+      "needs"
+    ],
+    [
+      "rule:R024@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R024@3.0",
+      "check:position_check",
+      "requires"
+    ],
+    [
+      "rule:R025@3.0",
+      "check:shape_check",
+      "uses"
+    ],
+    [
+      "rule:R025@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R025@3.0",
+      "check:shape_check",
+      "requires"
+    ],
+    [
+      "rule:R026@3.0",
+      "check:shape_check",
+      "uses"
+    ],
+    [
+      "rule:R026@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R026@3.0",
+      "check:shape_check",
+      "requires"
+    ],
+    [
+      "rule:R027@3.0",
+      "check:shape_check",
+      "uses"
+    ],
+    [
+      "rule:R027@3.0",
+      "check:position_check",
+      "uses"
+    ],
+    [
+      "rule:R027@3.0",
+      "extract:geometry_v1",
+      "needs"
+    ],
+    [
+      "rule:R027@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R027@3.0",
+      "check:shape_check",
+      "requires"
+    ],
+    [
+      "rule:R027@3.0",
+      "check:position_check",
+      "requires"
+    ],
+    [
+      "rule:R028@3.0",
+      "check:color_dot_match",
+      "uses"
+    ],
+    [
+      "rule:R028@3.0",
+      "extract:color_v1",
+      "needs"
+    ],
+    [
+      "rule:R028@3.0",
+      "check:color_dot_match",
+      "requires"
+    ],
+    [
+      "rule:R029@3.0",
+      "check:shape_check",
+      "uses"
+    ],
+    [
+      "rule:R029@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R029@3.0",
+      "check:shape_check",
+      "requires"
+    ],
+    [
+      "rule:R030@3.0",
+      "check:ratio_check",
+      "uses"
+    ],
+    [
+      "rule:R030@3.0",
+      "extract:geometry_v1",
+      "needs"
+    ],
+    [
+      "rule:R030@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R030@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R030@3.0",
+      "check:ratio_check",
+      "requires"
+    ],
+    [
+      "rule:R031@3.0",
+      "check:exact_text_present",
+      "uses"
+    ],
+    [
+      "rule:R031@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R031@3.0",
+      "check:exact_text_present",
+      "requires"
+    ],
+    [
+      "rule:R032@3.0",
+      "check:text_conflict",
+      "uses"
+    ],
+    [
+      "rule:R032@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R032@3.0",
+      "check:text_conflict",
+      "requires"
+    ],
+    [
+      "rule:R033@3.0",
+      "check:ordered_steps",
+      "uses"
+    ],
+    [
+      "rule:R033@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R033@3.0",
+      "check:ordered_steps",
+      "requires"
+    ],
+    [
+      "rule:R034@3.0",
+      "check:paired_conditions",
+      "uses"
+    ],
+    [
+      "rule:R034@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R034@3.0",
+      "check:paired_conditions",
+      "requires"
+    ],
+    [
+      "rule:R035@3.0",
+      "check:exact_text_present",
+      "uses"
+    ],
+    [
+      "rule:R035@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R035@3.0",
+      "check:exact_text_present",
+      "requires"
+    ],
+    [
+      "rule:R036@3.0",
+      "check:exact_text_present",
+      "uses"
+    ],
+    [
+      "rule:R036@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R036@3.0",
+      "check:exact_text_present",
+      "requires"
+    ],
+    [
+      "rule:R037@3.0",
+      "check:unit_convert_compare",
+      "uses"
+    ],
+    [
+      "rule:R037@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R037@3.0",
+      "check:unit_convert_compare",
+      "requires"
+    ],
+    [
+      "rule:R038@3.0",
+      "check:unit_convert_compare",
+      "uses"
+    ],
+    [
+      "rule:R038@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R038@3.0",
+      "check:unit_convert_compare",
+      "requires"
+    ],
+    [
+      "rule:R039@3.0",
+      "check:range_contains",
+      "uses"
+    ],
+    [
+      "rule:R039@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R039@3.0",
+      "check:range_contains",
+      "requires"
+    ],
+    [
+      "rule:R040@3.0",
+      "check:percent_sum",
+      "uses"
+    ],
+    [
+      "rule:R040@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R040@3.0",
+      "check:percent_sum",
+      "requires"
+    ],
+    [
+      "rule:R041@3.0",
+      "check:unit_convert_compare",
+      "uses"
+    ],
+    [
+      "rule:R041@3.0",
+      "extract:face_view_v1",
+      "needs"
+    ],
+    [
+      "rule:R041@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R041@3.0",
+      "check:unit_convert_compare",
+      "requires"
+    ],
+    [
+      "rule:R042@3.0",
+      "check:date_plus_days",
+      "uses"
+    ],
+    [
+      "rule:R042@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R042@3.0",
+      "check:date_plus_days",
+      "requires"
+    ],
+    [
+      "rule:R042@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:R043@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:R043@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R043@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_valid",
+      "uses"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_order",
+      "uses"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_interval_contains",
+      "uses"
+    ],
+    [
+      "rule:R044@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_valid",
+      "requires"
+    ],
+    [
+      "rule:R044@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_order",
+      "requires"
+    ],
+    [
+      "rule:R044@3.0",
+      "check:date_interval_contains",
+      "requires"
+    ],
+    [
+      "rule:R045@3.0",
+      "check:set_coverage",
+      "uses"
+    ],
+    [
+      "rule:R045@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R045@3.0",
+      "check:set_coverage",
+      "requires"
+    ],
+    [
+      "rule:R045@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R046@3.0",
+      "check:void_status_gate",
+      "uses"
+    ],
+    [
+      "rule:R046@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R046@3.0",
+      "extract:label_boundary_v1",
+      "needs"
+    ],
+    [
+      "rule:R046@3.0",
+      "check:void_status_gate",
+      "requires"
+    ],
+    [
+      "rule:R047@3.0",
+      "check:normalized_equal",
+      "uses"
+    ],
+    [
+      "rule:R047@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R047@3.0",
+      "check:normalized_equal",
+      "requires"
+    ],
+    [
+      "rule:R047@3.0",
+      "norm:exact_v1",
+      "requires"
+    ],
+    [
+      "rule:R048@3.0",
+      "check:conditional_trigger",
+      "uses"
+    ],
+    [
+      "rule:R048@3.0",
+      "check:date_interval_contains",
+      "uses"
+    ],
+    [
+      "rule:R048@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R048@3.0",
+      "check:conditional_trigger",
+      "requires"
+    ],
+    [
+      "rule:R048@3.0",
+      "check:date_interval_contains",
+      "requires"
+    ],
+    [
+      "rule:R048@3.0",
+      "date:gregorian_v1",
+      "requires"
+    ],
+    [
+      "rule:R049@3.0",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:R049@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R049@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R049@3.0",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:R049@3.0",
+      "norm:nfkc_strip_v1",
+      "requires"
+    ],
+    [
+      "rule:R050@3.0",
+      "check:mapping_table_match",
+      "uses"
+    ],
+    [
+      "rule:R050@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R050@3.0",
+      "extract:matrix_v1",
+      "needs"
+    ],
+    [
+      "rule:R050@3.0",
+      "check:mapping_table_match",
+      "requires"
+    ],
+    [
+      "rule:R051@3.0",
+      "check:range_contains",
+      "uses"
+    ],
+    [
+      "rule:R051@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R051@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R051@3.0",
+      "check:range_contains",
+      "requires"
+    ],
+    [
+      "rule:R052@3.0",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:R052@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R052@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R052@3.0",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:R052@3.0",
+      "norm:nfkc_strip_v1",
+      "requires"
+    ],
+    [
+      "rule:R053@3.0",
+      "check:cross_source_match",
+      "uses"
+    ],
+    [
+      "rule:R053@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R053@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R053@3.0",
+      "check:cross_source_match",
+      "requires"
+    ],
+    [
+      "rule:R053@3.0",
+      "norm:model_v1",
+      "requires"
+    ],
+    [
+      "rule:R053@3.0",
+      "norm:nfkc_strip_v1",
+      "requires"
+    ],
+    [
+      "rule:R054@3.0",
+      "check:conflict_priority",
+      "uses"
+    ],
+    [
+      "rule:R054@3.0",
+      "extract:doc_structure_v1",
+      "needs"
+    ],
+    [
+      "rule:R054@3.0",
+      "check:conflict_priority",
+      "requires"
+    ],
+    [
+      "rule:R055@3.0",
+      "check:exact_text_present",
+      "uses"
+    ],
+    [
+      "rule:R055@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R055@3.0",
+      "check:exact_text_present",
+      "requires"
+    ],
+    [
+      "rule:R056@3.0",
+      "check:field_present",
+      "uses"
+    ],
+    [
+      "rule:R056@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R056@3.0",
+      "check:field_present",
+      "requires"
+    ],
+    [
+      "rule:R057@3.0",
+      "check:either_or_plan",
+      "uses"
+    ],
+    [
+      "rule:R057@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:R057@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R057@3.0",
+      "check:either_or_plan",
+      "requires"
+    ],
+    [
+      "rule:R058@3.0",
+      "check:regex_match",
+      "uses"
+    ],
+    [
+      "rule:R058@3.0",
+      "extract:ocr_fields_v1",
+      "needs"
+    ],
+    [
+      "rule:R058@3.0",
+      "check:regex_match",
+      "requires"
+    ],
+    [
+      "rule:R059@3.0",
+      "check:clarification_gap",
+      "uses"
+    ],
+    [
+      "rule:R059@3.0",
+      "check:shape_check",
+      "uses"
+    ],
+    [
+      "rule:R059@3.0",
+      "extract:color_v1",
+      "needs"
+    ],
+    [
+      "rule:R059@3.0",
+      "extract:shape_v1",
+      "needs"
+    ],
+    [
+      "rule:R059@3.0",
+      "check:clarification_gap",
+      "requires"
+    ],
+    [
+      "rule:R059@3.0",
+      "check:shape_check",
+      "requires"
+    ],
+    [
+      "rule:R060@3.0",
+      "check:clarification_gap",
+      "uses"
+    ],
+    [
+      "rule:R060@3.0",
+      "extract:connection_v1",
+      "needs"
+    ],
+    [
+      "rule:R060@3.0",
+      "check:clarification_gap",
+      "requires"
+    ]
+  ]
+}

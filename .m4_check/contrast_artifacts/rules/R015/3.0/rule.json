@@ -1,0 +1,16 @@
+{
+  "rule_id": "R015",
+  "version": "3.0",
+  "title": "整件数量格式",
+  "rule_family_id": "F03",
+  "rule_family": "字段完整性与格式",
+  "source_type": "fictional_competition_rule",
+  "general_policy_ref": "规则总则.md",
+  "general_policy_version": "3.0",
+  "rule_text": "“件数”字段须为不带小数点的正整数，后接“件”；0、负数、小数或仅写“一套”不满足要求。",
+  "material_role_candidates": [
+    "package_photos",
+    "declared_metadata"
+  ],
+  "material_note": "材料类型是规则族可能涉及的范围，实际所需材料按本条原文确定。"
+}
