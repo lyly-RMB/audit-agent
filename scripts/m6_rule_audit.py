@@ -24,13 +24,15 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from core import artifact_hash, rulespec  # noqa: E402
 from core.checks.parts import PARTS  # noqa: E402
 
-RULES_DIR = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\01_规则包")
+RULES_DIR = data_pack() / "01_规则包"
 
 UNITS = {
     "毫米": "mm", "mm": "mm",

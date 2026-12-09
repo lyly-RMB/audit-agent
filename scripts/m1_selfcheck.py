@@ -13,6 +13,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
@@ -20,7 +22,7 @@ from core import artifacts, files  # noqa: E402
 from core.official import artifact_hash, contracts, quality  # noqa: E402
 from service import validate  # noqa: E402
 
-PACK = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包")
+PACK = data_pack()
 WORK = ROOT / ".m1_check"
 
 checks = []

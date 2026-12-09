@@ -7,7 +7,9 @@ Materials still resolve to the official assets tree via O2_MATERIALS_DIR, so the
 import json
 from pathlib import Path
 
-DATASET = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
+from _paths import data_pack
+
+DATASET = data_pack() / "03_公开开发集"
 OUT = Path(r"C:\Users\Administrator\Desktop\o2-audit-agent\.m2_check")
 
 

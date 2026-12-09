@@ -11,6 +11,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
@@ -19,8 +21,7 @@ from core import version_compare  # noqa: E402
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 WORK = ROOT / ".m5_check"
 FIX = WORK / "fixtures"
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
-
+DEV = data_pack() / "03_公开开发集"
 CASES, FAILS = [], []
 
 

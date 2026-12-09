@@ -10,9 +10,11 @@ import json
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parents[1]
-RULES = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\01_规则包\进阶规则60条.jsonl")
-GOLD = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集\references\audit_gold.jsonl")
+RULES = data_pack() / "01_规则包" / "进阶规则60条.jsonl"
+GOLD = data_pack() / "03_公开开发集" / "references" / "audit_gold.jsonl"
 
 
 def main() -> int:

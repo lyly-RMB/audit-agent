@@ -15,8 +15,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
-PACK = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包")
+PACK = data_pack()
 BASE_RULES = PACK / "01_规则包" / "基础规则版本.jsonl"
 EXT_RULES = PACK / "01_规则包" / "进阶规则60条.jsonl"
 DEV_INPUTS = PACK / "03_公开开发集" / "inputs" / "audit_inputs.jsonl"

@@ -10,8 +10,10 @@ import hashlib
 import json
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
-PACK = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包")
+PACK = data_pack()
 RULES_FILE = PACK / "01_规则包" / "进阶规则60条.jsonl"
 SPECS = ROOT / "specs"
 

@@ -19,6 +19,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
@@ -27,7 +29,7 @@ from core.official import artifact_hash  # noqa: E402
 
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 WORK = ROOT / ".m4_check"
-PKG = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包")
+PKG = data_pack()
 RULES = WORK / "all_rules.jsonl"
 INPUTS = PKG / "03_公开开发集" / "inputs" / "audit_inputs.jsonl"
 

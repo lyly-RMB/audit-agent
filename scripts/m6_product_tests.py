@@ -13,10 +13,12 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
+DEV = data_pack() / "03_公开开发集"
 WORK = ROOT / ".m6_check" / "web"
 DB = WORK / "app.db"
 CASES, FAILS = [], []

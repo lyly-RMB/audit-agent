@@ -15,13 +15,15 @@ import sys
 import time
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 WORK = ROOT / ".m6_check" / "clean"
 VENV = WORK / "venv"
 PY = str(VENV / "Scripts" / "python.exe")
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
+DEV = data_pack() / "03_公开开发集"
 SAMPLE = DEV / "标注样例"
 CASES, FAILS = [], []
 

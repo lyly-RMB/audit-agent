@@ -11,10 +11,10 @@ import io
 import json
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parents[1]
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
-
-
+DEV = data_pack() / "03_公开开发集"
 def load(path: Path) -> list[dict]:
     with io.open(path, encoding="utf-8") as fh:
         return [json.loads(line) for line in fh if line.strip()]

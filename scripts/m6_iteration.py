@@ -23,12 +23,14 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 WORK = ROOT / "iteration"
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
+DEV = data_pack() / "03_公开开发集"
 RULES = ROOT / ".m3_check" / "all_rules.jsonl"
 CASES, FAILS = [], []
 

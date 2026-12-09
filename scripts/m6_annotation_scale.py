@@ -23,10 +23,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
-DEV = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\03_公开开发集")
+DEV = data_pack() / "03_公开开发集"
 WORK = ROOT / ".m6_check" / "annotation_scale"
 
 MODEL_TARGET = ("提取指定材料中的型号完整文本行，包含字段名。不可读时value=null，"

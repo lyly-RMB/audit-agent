@@ -14,12 +14,14 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 WORK = ROOT / ".m6_check" / "rebuild"
 CANONICAL = ROOT / ".m4_check" / "v1"
-PACK = Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包")
+PACK = data_pack()
 # 覆盖十个规则族，避免只挑同族简单规则
 SAMPLE = ["R001", "R007", "R012", "R018", "R024", "R029", "R035", "R041", "R047", "R055"]
 CASES, FAILS = [], []

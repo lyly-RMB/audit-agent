@@ -11,11 +11,12 @@ import os
 import sys
 from pathlib import Path
 
+from _paths import data_pack_optional
+
 ROOT = Path(__file__).resolve().parent.parent
 
-DEFAULT_PACK = Path(os.environ.get(
-    "O2_PACK",
-    r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包"))
+# 资料包在则逐字节比对；不在则退化为冻结 sha256 基线（干净环境 / CI 可跑）
+DEFAULT_PACK = Path(os.environ.get("O2_PACK") or data_pack_optional() or "__no_pack__")
 
 # repo-relative path -> (pack-relative path, expected sha256)
 VENDORED = {

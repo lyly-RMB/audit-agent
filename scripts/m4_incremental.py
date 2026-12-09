@@ -21,6 +21,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from _paths import data_pack
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
@@ -30,8 +32,8 @@ from core.official import artifact_hash  # noqa: E402
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 WORK = ROOT / ".m4_check"
 RULES = WORK / "all_rules.jsonl"
-RULES_SRC = [Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\01_规则包\基础规则版本.jsonl"),
-             Path(r"C:\Users\Administrator\Desktop\O2_AI商品审核官_资料包\01_规则包\进阶规则60条.jsonl")]
+RULES_SRC = [data_pack() / "01_规则包" / "基础规则版本.jsonl",
+             data_pack() / "01_规则包" / "进阶规则60条.jsonl"]
 
 CASE = []
 FAILS = []
