@@ -81,9 +81,10 @@ d = ImageDraw.Draw(img)
 d.rectangle([0, 0, W, 10], fill=(26, 60, 110))
 center(d, "O2 AI 商品审核官", 300, F(96, True), (26, 60, 110))
 center(d, "规则原文是唯一判据 · 证据可回查 · 结果可复现", 440, F(40), (70, 90, 120))
-center(d, "【队名待填】", 560, F(44, True), (120, 130, 150))
-center(d, "复现入口：python app.py build / infer / iterate · 本地工作台五视图", 680,
+center(d, "艾枫欧队", 545, F(52, True), (26, 60, 110))
+center(d, "刘宇 · 王诗韵", 620, F(34), (90, 105, 130))
+center(d, "复现入口：python app.py build / infer / iterate · 本地工作台五视图", 710,
        F(30), (110, 120, 140))
-center(d, "SHEIN AI 创新挑战赛 · O2 赛题", 760, F(28), (150, 160, 175))
+center(d, "SHEIN AI 创新挑战赛 · O2 赛题", 785, F(28), (150, 160, 175))
 img.save(OUT / "card_G.png")
 print("cards done", rep.size)

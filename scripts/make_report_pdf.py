@@ -5,6 +5,7 @@ Runs in the isolated .pdf_venv (reportlab + pymupdf); the project .venv and its
 requirements.lock are untouched. All figures are taken from the verified docs
 (M6_quality.md / M6_rule_review.md / M4_engineering.md / DELIVERABLES.md).
 """
+import os
 import sys
 from pathlib import Path
 
@@ -19,7 +20,7 @@ from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph,
                                 Spacer, Table, TableStyle, PageBreak, KeepTogether)
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "方案报告_O2_AI商品审核官.pdf"
+OUT = Path(os.environ.get("O2_PDF_OUT") or (ROOT / "方案报告_O2_AI商品审核官.pdf"))
 
 pdfmetrics.registerFont(UnicodeCIDFont("STSong-Light"))
 FONT = "STSong-Light"
@@ -120,11 +121,11 @@ def build():
 
     s.append(P("01 队伍与赛题", CH2))
     s.append(ctable(["项目", "填写"], [
-        ["队伍名称", "【队伍核填】"],
+        ["队伍名称", "艾枫欧队"],
         ["所选赛题", "O2 AI 商品审核官（B001 两版本 + 进阶 R001–R060，共 62 条规则产物）"],
-        ["成员人数", "【队伍核填，含队长 1–4 人】"],
+        ["成员人数", "2 人（含队长 1 人）"],
     ], [3.0 * cm, W - 3.0 * cm]))
-    s.append(P("<b>成员分工</b>：【队伍核填，每人一句，如 建模与调参 / 工程实现 / 数据分析 / 报告与演示】", CB))
+    s.append(P("<b>成员分工</b>：刘宇（建模与调参 / 工程实现）；王诗韵（数据分析 / 报告与演示）", CB))
 
     s.append(P("02 一句话概述", CH2))
     s.append(P("针对 SHEIN 自营商品合规审核，以规则编译+离线感知+三值判定，做到 62 条规则可执行、公开集 63/64 正确且可复现。", CB))
@@ -136,7 +137,7 @@ def build():
 
     s.append(P("04 方法与技术路线", CH2))
     s.append(P("让规则原文成为唯一判据来源：每条 spec 逐句引用原文 sha256，数字+单位须正文出现，证据字段须真有抽取器产出。"
-               "AI（豆包）用于规则编译、缺陷诊断与回归；作品推理本身 model_calls=0。较基线 B001 单条，扩展到 62 条十族规则，"
+               "AI（GPT-5.6）用于规则编译、缺陷诊断与回归；作品推理本身 model_calls=0。较基线 B001 单条，扩展到 62 条十族规则，"
                "并加诊断驱动修复 Agent 与晋升门槛。流程：", CB))
     s.append(P("输入单元 → 适用性门 → RapidOCR 离线感知 → 12 类抽取器产证据 → 35 种检查零件核验 → 三值判定器（冲突优先）→ 结论+证据+trace", SMALL))
     s.append(PageBreak())
@@ -174,7 +175,7 @@ def build():
 
     s.append(P("09 AI 工具与来源声明", CH2))
     s.append(ctable(["AI 工具 / 开源代码 / 外部数据", "用在哪里", "来源或许可证"], [
-        ["豆包（Doubao）AI 编程助手", "规则编译 / 诊断 / 回归 / 文档（协作，非作品推理）", "队伍自备订阅"],
+        ["GPT-5.6 AI 编程助手", "规则编译 / 诊断 / 回归 / 文档（协作，非作品推理）", "队伍自备订阅"],
         ["RapidOCR（rapidocr_onnxruntime）", "作品离线文字感知", "开源 Apache-2.0"],
         ["Python 标准库（http.server / sqlite3）", "产品与五命令实现", "PSF License"],
     ], [4.6 * cm, 5.2 * cm, W - 9.8 * cm]))
